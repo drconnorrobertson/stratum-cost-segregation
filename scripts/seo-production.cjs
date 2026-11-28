@@ -27,3 +27,5 @@ fs.writeFileSync(file,s);console.log('SEO focus applied: '+file);
 require("./component-evidence-review.cjs")(root);
 
 require("./conversion-owner-consolidation.cjs")(root);
+
+require("./publish-study-evidence.cjs")(root);

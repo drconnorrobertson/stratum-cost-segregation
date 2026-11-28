@@ -1,0 +1,58 @@
+[
+  [
+    "fixed-asset-ledger-crosswalk",
+    "Crosswalk a cost segregation report to the fixed-asset ledger",
+    "Map each study line to the original asset or project record before importing new depreciation rows.",
+    "The study lists the first-floor electrical work by component, while the fixed-asset ledger lists one renovation project. Use the project ID and invoices to map each study line back to that record, then tie the total to the amount within scope.",
+    "Keep the old ledger ID, study ID, source document and reconciled amount in a crosswalk. Give the preparer any rows that belong to more than one project or cannot be matched."
+  ],
+  [
+    "bid-alternate-scope-reconciliation",
+    "Reconcile bid alternates to final costs in a cost segregation study",
+    "Confirm which proposed alternates were accepted and trace the completed work to final costs.",
+    "A contractor’s bid includes an alternate for extra loading equipment, but the owner accepted only the base scope. Check the signed proposal and final billing before asking the study team to include the alternate.",
+    "Keep a schedule of accepted, rejected and partially accepted items. Reconcile it to change orders and the final project ledger instead of assigning costs from the original bid."
+  ],
+  [
+    "credit-memos-and-construction-cost",
+    "Match contractor credits to the costs in a cost segregation study",
+    "Use credit memos and revised pay applications to identify which reported costs changed.",
+    "A $50,000 project invoice is followed by a $6,000 credit for work that was removed. If the credit relates entirely to that original line, its net recorded amount is $44,000 before any other reconciliation.",
+    "Record the original document, credit memo, scope and amount. If a credit applies to more than one line, ask for support for how the credit is assigned."
+  ],
+  [
+    "shared-service-room-cost-mapping",
+    "Document shared service rooms in a cost segregation study",
+    "Show which areas and systems a shared room supports before reviewing its cost allocation.",
+    "A service room houses equipment serving both warehouse operations and general building functions. Mark the supported areas on the plan, and use equipment schedules to distinguish shared systems from components serving one function.",
+    "Provide the annotated drawings, equipment identifiers and contractor breakdown. Ask the study team to explain shared-cost assumptions and reconcile them to the source costs."
+  ],
+  [
+    "invoice-to-asset-photo-crosswalk",
+    "Tie cost segregation photos to invoices and asset identifiers",
+    "Use stable identifiers so a reviewer can locate both an installed component and its supporting record.",
+    "Three photos show similar fixtures in different rooms. Label each image with the building, room and fixture identifier. Match the identifiers to plans and invoice descriptions where possible.",
+    "Keep the image date, location, asset ID and invoice reference in the same register. Flag observations made without a matching invoice so the report can explain the evidence actually used."
+  ],
+  [
+    "change-order-cost-overlap",
+    "Avoid counting a construction change order twice in a cost segregation study",
+    "Compare approved change orders with the updated contract schedule and payment records.",
+    "A $12,000 change order appears in its own file and is also included in the final schedule of values. Match the change-order number to the billed line, and record the cost once in the reconciliation.",
+    "Track the original scope, additions, deductions and approved net change. Tie the contract total to the amounts used in the study and document outstanding differences."
+  ],
+  [
+    "asset-file-import-check",
+    "Check a cost segregation asset file before importing it",
+    "Verify identifiers and depreciation inputs before importing a schedule into tax software.",
+    "An export has three records for Building A but the preparer’s import preview shows two because one asset ID is duplicated. Fix the identifier and rerun the preview before posting the new schedule.",
+    "Compare row counts and totals by property and cost category. Review placed-in-service dates and any fields changed by formatting or mapping. Keep the issued file and import preview with the final reconciliation."
+  ],
+  [
+    "property-phase-scope-record",
+    "Record which construction phases a cost segregation study covers",
+    "Identify separately tracked phases and document when each area became ready for its intended use.",
+    "The owner begins operating one warehouse bay while a second bay remains under construction. Keep phase budgets and inspection or turnover records separately and have the preparer review the dates before using the schedule.",
+    "Label the drawings, invoices and asset rows by phase. Ask the study provider to state which phases are within scope and how shared costs were reconciled."
+  ]
+]
