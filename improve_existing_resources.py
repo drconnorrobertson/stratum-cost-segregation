@@ -23,8 +23,8 @@ def render_pricing_guide(related):
     rate=policy['perSquareFoot']; minimum=policy['minimumPerProperty']
     money=lambda amount: '$'+format(amount, ',.0f')
     fee=lambda area: max(minimum, area*rate)
-    title='Cost Segregation Study Cost: Fees and Quote Checklist'
-    description='Work through per-property minimums, portfolio fee examples and a checklist for comparing study quotes with separately engaged implementation work.'
+    title='Cost Segregation Pricing: Study Fees and Quote Worksheet'
+    description='Stratum charges $1 per square foot with a $2,000 minimum per property. Compare study quotes and separate tax-preparer fees with a downloadable worksheet.'
     body=section('Start with the published rate and the property list',
       f"Stratum publishes a study rate of {money(rate)} per square foot with a {money(minimum)} minimum per property. Apply the minimum separately to each property in a portfolio. Confirm the measured area and written scope before treating a calculator result as an accepted quote.")
     body+='<p>Use the <a href="/pricing/">current pricing schedule and single-property fee calculator</a> for the service offer. This guide helps organize a comparison: which addresses are included, how each fee is calculated, and which other work still needs a separate price. Pricing was checked against that published schedule on November 21, 2026.</p>'
@@ -50,6 +50,7 @@ def render_pricing_guide(related):
     body+=section('Build an all-in comparison from actual written prices',
       'Keep the study fee in one line and separately quoted implementation or other work in their own lines. Mark an item as included only when the proposal says so; do not count it again as an extra charge. Leave an unquoted amount unresolved rather than inventing an allowance that makes the total look complete.',
       'Ask the return preparer to identify the work needed for your property before assuming the study fee is the complete project cost. The study price is not a calculation of a deduction, refund or usable tax benefit. Compare those questions separately with the appropriate adviser.')
+    body+='<p><a href="/assets/downloads/study-quote-comparison.csv" download>Download the study quote comparison worksheet (CSV)</a>. Use one copy per property. Enter only charges confirmed in writing and keep open items below the total so they can be resolved before you compare offers.</p>'
     body+=section('Take one complete comparison into the engagement discussion',
       'Bring the property list, measurement sources, both proposals and a short list of unresolved inclusions. Confirm the accepted fee, deliverables, required records, responsible preparer and delivery assumptions in writing. Retain the agreed version with the final study.')
     render('blog/cost-segregation-study-cost-pricing',title,description,body,'Study buyer guidance',related,('study','depreciation','loss'))
@@ -58,10 +59,10 @@ def render_pricing_guide(related):
     def updated_schema(match):
         data=json.loads(match[1])
         for node in data.get('@graph',[]):
-            if node.get('@type') in ('WebPage','Article'): node['dateModified']='2026-11-21'
+            if node.get('@type') in ('WebPage','Article'): node['dateModified']='2026-11-28'
         return '<script type="application/ld+json">'+json.dumps(data,ensure_ascii=False)+'</script>'
     text=re.sub(r'<script type="application/ld\+json">(.*?)</script>',updated_schema,text,flags=re.S)
-    text=text.replace('Published October 9, 2026 · Stratum editorial team','Published October 9, 2026 · Updated November 21, 2026 · Stratum editorial team')
+    text=text.replace('Published October 9, 2026 · Stratum editorial team','Published October 9, 2026 · Updated November 28, 2026 · Stratum editorial team')
     article.write_text(text)
 
 def main():
