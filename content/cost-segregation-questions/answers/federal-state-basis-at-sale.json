@@ -33,6 +33,10 @@
     {
       "url": "/resources/scenarios/portfolio-across-states-tax-preparer-handoff/",
       "label": "Coordinate the tax handoff for a multistate property portfolio"
+    },
+    {
+      "url": "/cost-segregation-questions/section-179-state-federal-comparison/",
+      "label": "Compare federal and state Section 179 treatment before a sale"
     }
   ]
 }

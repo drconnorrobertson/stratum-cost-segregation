@@ -87,6 +87,7 @@ module.exports = function publishCostSegregationQuestions(output) {
   if (new Set(articles.map(article => slugify(article.question))).size !== articles.length) {
     throw Error('Duplicate published cost segregation questions');
   }
+  const articleUrls = new Set(articles.map(article => article.url));
   for (const article of articles) {
     if (!article.question.endsWith('?') || !article.description || words(article.html) < 2000 ||
         !article.sources?.length || article.related?.length < 2) {
@@ -96,7 +97,7 @@ module.exports = function publishCostSegregationQuestions(output) {
       throw Error('Invalid primary source at ' + article.url);
     }
     for (const item of article.related) {
-      if (!item.url.startsWith('/') || !fs.existsSync(fileFor(item.url))) {
+      if (!item.url.startsWith('/') || (!articleUrls.has(item.url) && !fs.existsSync(fileFor(item.url)))) {
         throw Error('Missing Stratum reference ' + item.url + ' from ' + article.url);
       }
       const references = linked.get(item.url) || [];
