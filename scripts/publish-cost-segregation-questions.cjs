@@ -43,6 +43,11 @@ module.exports = function publishCostSegregationQuestions(output) {
     return { ...answer, topic, url: hub + slug + '/' };
   });
 
+  const groups = Map.groupBy(articles, article => article.topic);
+  const topicPath = topic => hub + 'topics/' + slugify(topic) + '/';
+  const activeTopics = new Set([...groups].filter(([, pages]) => pages.length >= 4).map(([topic]) => topic));
+  const topicLink = topic => ({url: topicPath(topic), label: topic});
+
   function write(url, title, description, body, article = false) {
     const file = fileFor(url);
     const canonical = origin + url;
@@ -51,7 +56,7 @@ module.exports = function publishCostSegregationQuestions(output) {
     }
     const crumbs = [{ '@type': 'ListItem', position: 1, name: 'Stratum', item: origin + '/' }];
     crumbs.push({ '@type': 'ListItem', position: 2, name: 'Cost segregation questions', item: origin + hub });
-    if (article) crumbs.push({ '@type': 'ListItem', position: 3, name: title, item: canonical });
+    if (url !== hub) crumbs.push({ '@type': 'ListItem', position: 3, name: title, item: canonical });
     const structured = {
       '@context': 'https://schema.org',
       '@graph': [
@@ -61,7 +66,7 @@ module.exports = function publishCostSegregationQuestions(output) {
         { '@type': 'BreadcrumbList', itemListElement: crumbs }
       ]
     };
-    const breadcrumb = `<nav aria-label="Breadcrumb"><ol><li>${link('/', 'Stratum')}</li>${article
+    const breadcrumb = `<nav aria-label="Breadcrumb"><ol><li>${link('/', 'Stratum')}</li>${url !== hub
       ? `<li>${link(hub, 'Cost segregation questions')}</li><li aria-current="page">${esc(title)}</li>`
       : '<li aria-current="page">Cost segregation questions</li>'}</ol></nav>`;
     const markup = `<!doctype html><html lang="en"><head>
@@ -113,18 +118,28 @@ module.exports = function publishCostSegregationQuestions(output) {
     const contents = '<details><summary>Jump to a follow-up question</summary><ul>' +
       headings.map(({id, text}) => `<li><a href="#${id}">${text}</a></li>`).join('') +
       '</ul></details>';
+    const category = activeTopics.has(article.topic) ? [topicLink(article.topic)] : [];
     write(article.url, article.question, article.description,
       `<article>${answer.replace('</p>', '</p>' + contents)}</article>
       <section><h2>Want help reviewing your property file?</h2><p>Bring the property type, the study scope and the records you already have to a discovery call.</p>${book}</section>
       <section><h2>Which sources support this answer?</h2>${list(article.sources)}</section>
-      <section><h2>What should I read next?</h2>${list([...peers, ...article.related, {url: hub, label: 'Browse all published cost segregation answers'}])}</section>`, true);
+      <section><h2>What should I read next?</h2>${list([...peers, ...article.related, ...category, {url: hub, label: 'Browse all published cost segregation answers'}])}</section>`, true);
   }
 
-  const groups = Map.groupBy(articles, article => article.topic);
+  for (const topic of activeTopics) {
+    const items = groups.get(topic).map(({url, question}) => ({url, label: question}));
+    write(topicPath(topic), topic + ' Questions', 'Explore cost segregation questions about ' + topic.toLowerCase() +
+      ', with direct answers, working examples and source materials.',
+      `<section><h2>Which question are you working through?</h2>${list(items)}</section>
+      <section><h2>Want to discuss your property?</h2>${book}</section>`);
+  }
+
   write(hub, 'Cost Segregation Questions and Answers',
     'Get direct answers to practical cost segregation questions. Review source records, worked examples and questions to take to your return preparer.',
     `<p class="tax-guide-lead">Get a direct answer, work through the records and see what to ask your cost segregation provider or return preparer.</p>${book}
-    ${[...groups].map(([topic, pages]) => `<section><h2>${esc(topic)}</h2>${list(pages.map(page => ({url: page.url, label: page.question})))}</section>`).join('')}
+    ${[...groups].map(([topic, pages]) => `<section><h2>${esc(topic)}</h2>${list(pages.slice(0, 5)
+      .map(page => ({url: page.url, label: page.question})))}
+      ${activeTopics.has(topic) ? `<p>${link(topicPath(topic), 'Browse all ' + topic.toLowerCase() + ' questions')}</p>` : ''}</section>`).join('')}
     <section><h2>Where should I start?</h2>${list([
       {url: '/pricing/', label: 'Study pricing and scope'},
       {url: '/rental-owner-guide/', label: 'Rental owner guide and tools'},
@@ -141,7 +156,11 @@ module.exports = function publishCostSegregationQuestions(output) {
     const html = fs.readFileSync(file, 'utf8');
     const closing = /<\/main>/i.test(html) ? /<\/main>/i : /<footer\b/i;
     if (!closing.test(html)) throw Error('No insertion point for cost segregation questions at ' + url);
-    const section = `<aside aria-label="Related cost segregation questions" style="max-width:960px;margin:24px auto;padding:16px"><h2>Cost segregation questions and answers</h2>${list(items.slice(0, 6))}</aside>`;
+    const shown = items.slice(0, 6);
+    if (items.length > shown.length && !shown.some(item => item.url === hub)) {
+      shown.push({url: hub, label: 'Browse all published cost segregation answers'});
+    }
+    const section = `<aside aria-label="Related cost segregation questions" style="max-width:960px;margin:24px auto;padding:16px"><h2>Cost segregation questions and answers</h2>${list(shown)}</aside>`;
     fs.writeFileSync(file, html.replace(closing, match => section + match));
     xml = xml.replace(/<url>\s*<loc>(.*?)<\/loc>([\s\S]*?)<\/url>/g, (entry, loc) => {
       if (loc !== origin + url) return entry;
