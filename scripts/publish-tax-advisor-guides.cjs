@@ -5,12 +5,14 @@ const states = require('../content/tax-advisor/states.json');
 const markets = require('../content/top-city-markets.json');
 const marketByGeoid = new Map(markets.map(([slug, , , , geoid, population, housing]) =>
   [geoid, { slug, population, housing }]));
+const worksheet = require('./tax-advisor-worksheet.cjs');
 const local = require('../content/tax-advisor/local.json');
 const stateTopics = require('../content/tax-advisor/state-topics.json');
 
 const base = 'https://www.stratumcostsegregation.com';
 const ae = 'https://www.aetaxadvisors.com';
 const hub = '/tax-advisors/';
+const worksheetPath = hub + 'compare-proposals/';
 const date = '2026-11-29';
 const census = 'https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html';
 const directory = 'https://irs.treasury.gov/rpo/rpo.jsf';
@@ -20,6 +22,7 @@ const esc = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[char]));
 const link = (url, label) => `<a href="${esc(url)}">${esc(label)}</a>`;
+const worksheetLink = () => link(worksheetPath, 'Compare two tax advisor proposals');
 const list = items => `<ul>${items.map(item => `<li>${item}</li>`).join('')}</ul>`;
 const cityPath = city => `${hub}${city.slug}/`;
 const statePath = state => `${hub}${state.toLowerCase()}/`;
@@ -103,6 +106,7 @@ function cityContent(city, market) {
     <h2>Put competing quotes on the same scope</h2>
     <p>Give each provider the same facts and ask for a written breakdown. Record the price for the services you expect to use in the first year, including filings and outside specialists. Compare that total against the advisor’s process for turning recommendations into completed work.</p>
     ${scopeTable()}
+    <p>${worksheetLink()} against the same fee categories, filings and implementation scope.</p>
     <p>Ask for a sample deliverable with client details removed. A decision-ready plan should show the alternatives considered, factual assumptions, the next dates and who owns each task. A list of ideas can help you start a discussion. A written implementation assignment tells you what is due and who is responsible.</p>
   </section>
   <section>
@@ -196,10 +200,14 @@ ${body}
       const count = cities.filter(city => city.state === state).length;
       return `<li>${link(statePath(state), states[state][0])} <span>(${count})</span></li>`;
     }).join('')}</ul></section>
-    <section><h2>Start with the work you need</h2><p>Write down the decision, its deadline, which entities it affects and the expected end product. Ask each advisor for pricing and responsibility in the same categories.</p>${scopeTable()}</section>
+    <section><h2>Start with the work you need</h2><p>Write down the decision, its deadline, which entities it affects and the expected end product. Ask each advisor for pricing and responsibility in the same categories.</p>${scopeTable()}<p>${worksheetLink()} with a printable worksheet.</p></section>
     <section><h2>How this directory was built</h2><p>Coverage uses the 500 largest incorporated places in the July 2025 Census Bureau ranking. Some entries use the Census-defined portion of a consolidated city. Population determines coverage. The guides explain how to evaluate providers and introduce AE Tax Advisors’ nationwide planning services. Stratum publishes the directory and provides separate cost segregation studies.</p>
     ${list([link(census, 'Census Bureau ranking'), link(irs, 'IRS guidance for choosing a tax professional'), link(ae + '/', 'AE Tax Advisors')])}</section>`,
     'CollectionPage');
+
+  publish(worksheetPath, 'Tax Advisor Proposal Comparison Worksheet | Stratum',
+    'Compare two tax advisor quotes, calculate known first-year fees and record what each firm will file and implement. Print or save your comparison.',
+    'Tax Advisor Proposal Comparison Worksheet', [[hub, 'Tax advisor guides']], worksheet, 'WebPage');
 
   for (const code of allStates) {
     const [name, agencyUrl, agencyName] = states[code];
@@ -243,11 +251,13 @@ ${body}
     });
   }
 
-  if (published.size !== cities.length + allStates.length + 1 || !xml.includes('</urlset>')) {
+  if (published.size !== cities.length + allStates.length + 2 || !xml.includes('</urlset>')) {
     throw Error('Unexpected tax advisor sitemap coverage');
   }
   const entries = [...published].map(url => `  <url><loc>${url}</loc><lastmod>${date}</lastmod></url>`).join('\n');
   fs.writeFileSync(sitemapFile, xml.replace('</urlset>', entries + '\n</urlset>'));
-  fs.copyFileSync(path.join(__dirname, '../assets/tax-advisor-guides.css'), path.join(output, 'assets/tax-advisor-guides.css'));
-  console.log(`Published ${cities.length} city tax advisor guides and ${allStates.length + 1} directories`);
+  for (const asset of ['tax-advisor-guides.css', 'tax-advisor-worksheet.js']) {
+    fs.copyFileSync(path.join(__dirname, '../assets', asset), path.join(output, 'assets', asset));
+  }
+  console.log(`Published ${cities.length} city tax advisor guides and ${allStates.length + 1} directories, and a proposal worksheet`);
 };

@@ -1,7 +1,202 @@
 {
-  "new-york-ny": ["New York City corporation taxes", "https://www.tax.ny.gov/data/stats/taxfacts/corporation-tax.htm", "New York State lists New York City’s Business Corporation Tax separately from its own corporation tax. For a company with employees or operations in the city, ask your advisor to map the city and state returns separately and explain which activity drives each filing. For a move within the metro area, keep the dates and addresses behind any change in city residency or business activity."],
-  "los-angeles-ca": ["Los Angeles business address lookup", "https://finance.lacity.gov/business-location", "Los Angeles Finance has an address lookup for city boundaries and business registration. A Los Angeles mailing address can describe an operation in a different municipality. Check each work address, then take the result and your receipts by location to the advisor reviewing registration and renewal."],
-  "philadelphia-pa": ["Philadelphia Business Income & Receipts Tax", "https://www.phila.gov/services/payments-assistance-taxes/taxes/business-taxes/business-taxes-by-type/business-income-receipts-tax-birt/", "Philadelphia’s Business Income & Receipts Tax uses gross receipts and net income. Ask the advisor to address each base, explain which business activity belongs in the city calculation and calendar any separate filings. Bring a city receipts reconciliation and identify any projects conducted outside Philadelphia."],
-  "seattle-wa": ["Seattle business taxes", "https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes", "Seattle’s business license tax has its own rules alongside Washington’s business and occupation tax. Map receipts to city and state reporting separately. Ask the advisor to review current-year filing and payment requirements independently, especially if revenue is under a payment threshold."],
-  "portland-or": ["Portland business tax filing", "https://www.portland.gov/revenue/business-tax", "Portland’s Revenue Division administers business filings for overlapping jurisdictions, including the city, Multnomah County and Metro. A Portland address alone will not tell you which returns apply. Bring every operating address and ask your advisor to give you a filing matrix by jurisdiction and entity."]
+  "new-york-ny": [
+    "New York City corporation taxes",
+    "https://www.tax.ny.gov/data/stats/taxfacts/corporation-tax.htm",
+    "New York State lists New York City’s Business Corporation Tax separately from its own corporation tax. For a company with employees or operations in the city, ask your advisor to map the city and state returns separately and explain which activity drives each filing. For a move within the metro area, keep the dates and addresses behind any change in city residency or business activity."
+  ],
+  "los-angeles-ca": [
+    "Los Angeles business address lookup",
+    "https://finance.lacity.gov/business-location",
+    "Los Angeles Finance has an address lookup for city boundaries and business registration. A Los Angeles mailing address can describe an operation in a different municipality. Check each work address, then take the result and your receipts by location to the advisor reviewing registration and renewal."
+  ],
+  "chicago-il": [
+    "Chicago Business Direct",
+    "https://chicago.gov/businessdirect",
+    "Chicago Business Direct brings city business licenses and tax accounts into one portal. Export the current account list and gather prior city returns and payment confirmations. Ask who will own each renewal and filing after the handoff."
+  ],
+  "houston-tx": [
+    "Houston hotel occupancy tax for short-term rentals",
+    "https://www.houstontx.gov/ara/str/hot",
+    "Review Houston hotel occupancy tax by rental address. Give the advisor marketplace statements and direct bookings separately so they can reconcile amounts collected and determine which city filings need review."
+  ],
+  "phoenix-az": [
+    "Phoenix transaction privilege and use tax licensing",
+    "https://www.phoenix.gov/administration/departments/finance/privilege-sales-use-tax/privilege-tax-license.html",
+    "Use the city’s activity guidance and location lookup when mapping transaction privilege tax. If you are acquiring an operating business, ask who will request the seller’s Arizona Certificate of Compliance and when it is needed."
+  ],
+  "philadelphia-pa": [
+    "Philadelphia Business Income & Receipts Tax",
+    "https://www.phila.gov/services/payments-assistance-taxes/taxes/business-taxes/business-taxes-by-type/business-income-receipts-tax-birt/",
+    "Philadelphia’s Business Income & Receipts Tax uses gross receipts and net income. Ask the advisor to address each base, explain which business activity belongs in the city calculation and calendar any separate filings. Bring a city receipts reconciliation and identify any projects conducted outside Philadelphia."
+  ],
+  "san-antonio-tx": [
+    "San Antonio short-term rental registration",
+    "https://www.sa.gov/Directory/Departments/DSD/STR",
+    "Keep the property address, short-term rental permit and past hotel tax reports together. Ask the advisor to identify the person responsible for permit renewals and the person responsible for reviewing lodging-tax filings."
+  ],
+  "san-diego-ca": [
+    "San Diego Business and Rental Unit Business Tax",
+    "https://www.sandiego.gov/treasurer/taxesfees/btax",
+    "Check the city’s business registration and rental-unit tax guidance for each location. Bring the business tax certificate, rental property addresses and unit counts so the advisor can review the accounts separately."
+  ],
+  "dallas-tx": [
+    "Dallas hotel occupancy tax",
+    "https://www.dallascityhall.com/departments/controllersoffice/Pages/hotels-occupancy-tax.aspx",
+    "For a lodging business, reconcile eligible room receipts, exemption records, booking statements and payment confirmations by property. Ask who reviews Dallas hotel occupancy tax and how that work coordinates with Texas reporting."
+  ],
+  "fort-worth-tx": [
+    "Fort Worth hotel occupancy tax portal",
+    "https://www.fortworthtexas.gov/short-term-rentals/hotel-occupancy-tax-system",
+    "Confirm the property is registered in the city’s hotel occupancy tax system, then assemble the account history and reservations by booking channel. Ask who will take over Localgov filings and how they will address any gaps."
+  ],
+  "jacksonville-fl": [
+    "Jacksonville and Duval Local Business Tax Receipt",
+    "https://taxcollector.jacksonville.gov/taxes/local-business-tax",
+    "Separate the local business tax receipt from any commercial Certificate of Use. For operations in Jacksonville Beach, Atlantic Beach, Neptune Beach or Baldwin, check the municipality’s requirements as well. Bring actual addresses and prior receipt renewals."
+  ],
+  "austin-tx": [
+    "Austin hotel occupancy tax FAQ",
+    "https://www.austintexas.gov/financial-services/hotel-occupancy-taxes-faq",
+    "Use the city’s lodging-tax FAQ to confirm jurisdiction and filing questions by property. Bring booking dates, direct receipts, marketplace statements and prior returns. Ask who will reconcile payments before filing."
+  ],
+  "san-jose-ca": [
+    "San José business tax and registration",
+    "https://www.sanjoseca.gov/your-government/departments-offices/finance/business-tax-registration",
+    "When a business moves, opens a location or changes operators, review its city business tax account and certificate. Bring the operating start date, actual business locations and employee counts for the advisor’s review."
+  ],
+  "charlotte-nc": [
+    "Mecklenburg County business personal property",
+    "https://tax.mecknc.gov/personal-property-and-registered-motor-vehicles/bpp",
+    "Keep the county business personal property listing with your fixed-asset ledger. Ask the advisor to reconcile original costs, equipment locations and disposals, then document how the county list ties to the income-tax depreciation schedule."
+  ],
+  "columbus-oh": [
+    "Columbus income tax and employer withholding",
+    "https://www.columbus.gov/Government/City-Auditor/Income-Tax-Division/General-Income-Tax-Information",
+    "Ask the advisor to review municipal net profit filings and employer withholding as separate work. Bring employee work municipalities, prior city withholding returns and the company’s CRISP account history."
+  ],
+  "indianapolis-in": [
+    "Indiana DOR County Innkeeper’s Tax",
+    "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/county-innkeepers-tax/",
+    "Indiana DOR lists Marion County among the jurisdictions where it collects the innkeeper’s tax. Bring registrations for each property, reservations by channel and prior INTIME filings so the advisor can reconcile the property accounts."
+  ],
+  "san-francisco-ca": [
+    "San Francisco annual business registration and tax instructions",
+    "https://sftreasurer.org/annual-business-registration-and-tax-form-instructions-25-27",
+    "San Francisco combines business registration renewal and several applicable business taxes on its annual form. Bring the entity chart and reconciled city receipts. Ask your advisor to review the renewal, each applicable tax and any residential lessor rules."
+  ],
+  "seattle-wa": [
+    "Seattle business taxes",
+    "https://www.seattle.gov/city-finance/business-taxes-and-licenses/business-taxes",
+    "Seattle’s business license tax has its own rules alongside Washington’s business and occupation tax. Map receipts to city and state reporting separately. Ask the advisor to review current-year filing and payment requirements independently, especially if revenue is under a payment threshold."
+  ],
+  "denver-co": [
+    "Denver business taxes and Occupational Privilege Tax",
+    "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Finance/Our-Divisions/Treasury/Business-Tax-Information",
+    "Denver describes employer and employee components of its Occupational Privilege Tax. Give your advisor and payroll provider a roster of who works in Denver and when, including owners who work in the business. Ask who confirms withholding, employer payments and filing setup."
+  ],
+  "nashville-tn": [
+    "Nashville and Davidson County business licensing",
+    "https://www.nashville.gov/departments/county-clerk/business-services/apply-business-license",
+    "The Davidson County Clerk distinguishes Nashville’s Urban Services District from the county’s General Services District. Verify each operating address, then ask which licenses apply to the site and who handles each renewal."
+  ],
+  "oklahoma-city-ok": [
+    "Oklahoma City business licensing",
+    "https://www.okc.gov/Infrastructure-Development/Business-Licensing",
+    "Oklahoma City lists separate licenses for home sharing and for hotels or motels. Before launching a lodging business, bring the property address, intended use and existing permits. Ask which city license applies and whether a separate state sales tax registration is needed."
+  ],
+  "washington-dc": [
+    "DC Office of Tax and Revenue business registration",
+    "https://otr.cfo.dc.gov/page/new-business-registration",
+    "The District uses Form FR-500 for new tax accounts and asks for the District locations where the business will collect sales tax. Bring your entity records and operating addresses, then assign responsibility for tax registration, business licensing and employer registrations."
+  ],
+  "el-paso-tx": [
+    "El Paso short-term rental hotel occupancy tax announcement",
+    "https://www.elpasotexas.gov/assets/Press-Releases/2026.09.06_NEWS-RELEASE-Short-term-Rentals-in-El-Paso-to-Contribute-to-Hotel-Occupancy-Taxes.pdf",
+    "El Paso announced a rollout of hotel occupancy tax collection for short-term rentals. Organize booking dates, gross charges and the tax collected by each marketplace. Ask the city to confirm the collection start date, registration and remittance responsibilities for your property."
+  ],
+  "las-vegas-nv": [
+    "City of Las Vegas business license application",
+    "https://www.lasvegasnevada.gov/Business/Business-License/Apply-For-A-Business-License",
+    "The city offers a jurisdiction check before you apply for a business license. Verify where the premises sit and give your advisor the address and activity so they can identify which agency handles your license and tax accounts."
+  ],
+  "boston-ma": [
+    "Boston business certificate for a trade name",
+    "https://www.boston.gov/permitting/permits/business-certificate",
+    "Boston requires a business certificate when operating under a name different from the legal name. Bring the trade name and entity documents so you can reconcile the state registration, certificate signer, invoices and filings before submitting."
+  ],
+  "detroit-mi": [
+    "Michigan Treasury Detroit withholding guidance",
+    "https://www.michigan.gov/taxes/citytax/detroit/business/withholding/filing",
+    "Michigan Treasury explains how Detroit withholding can apply when employees work remotely from the city. Bring work addresses and payroll reports and ask who will reconcile the city withholding and handle periodic filings."
+  ],
+  "louisville-ky": [
+    "Louisville Metro occupational tax forms",
+    "https://louisvilleky.gov/government/revenue-commission/forms-and-publications",
+    "Louisville Metro Revenue Commission publishes separate materials for business net profit and payroll withholding. Identify local receipts and activity by entity, match each entity to its commission account and assign each filing to the responsible preparer."
+  ],
+  "portland-or": [
+    "Portland business tax filing",
+    "https://www.portland.gov/revenue/business-tax",
+    "Portland’s Revenue Division administers business filings for overlapping jurisdictions, including the city, Multnomah County and Metro. A Portland address alone will not tell you which returns apply. Bring every operating address and ask your advisor to give you a filing matrix by jurisdiction and entity."
+  ],
+  "memphis-tn": [
+    "Memphis startup and local business tax guide",
+    "https://memphistn.gov/starting-a-business/",
+    "Memphis identifies separate Tennessee business-tax situs codes for the city and Shelby County. Bring your actual operating addresses and registrations, then ask your advisor to verify the codes and reconcile receipts by site."
+  ],
+  "baltimore-md": [
+    "Baltimore short-term rental licensing code",
+    "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/15/index.full.html",
+    "Baltimore’s short-term residential rental rules address licensing and the use of a permanent residence. Before projecting short-term income, bring the deed, intended occupancy and listing address to the city and your advisor to check whether your plans fit the local licensing requirements."
+  ],
+  "milwaukee-wi": [
+    "Milwaukee tourist rooming house licensing",
+    "https://city.milwaukee.gov/dns/directory/environmental/tourist-rooming-house",
+    "Milwaukee administers tourist rooming house licenses and inspections for short-term stays. Gather the floor plan and proposed booking setup. Confirm the inspection sequence with the city and ask your advisor how to record gross bookings, platform fees and remittances separately."
+  ],
+  "albuquerque-nm": [
+    "Albuquerque business licensing and New Mexico tax ID",
+    "https://www.cabq.gov/planning/business-registration-information",
+    "Albuquerque describes a business license for each outlet within city limits and lists a New Mexico business tax ID among the items to obtain first. Before opening a second site, confirm its address and activity and map state registration and city licensing by location."
+  ],
+  "fresno-ca": [
+    "Fresno business tax certificates and zone clearance",
+    "https://www.fresno.gov/finance/business-license-and-tax-certificate/",
+    "Fresno directs new businesses to obtain Planning Division zone clearance before applying for a business tax certificate. Bring the proposed address, activity and existing certificates. Ask your advisor which tax classification or additional permit needs review."
+  ],
+  "tucson-az": [
+    "Tucson business license renewal and location changes",
+    "https://www.tucsonaz.gov/Departments/Business-Services-Department/Taxpayer-Assistance-Division/Business-License-Renewal-FAQs",
+    "Tucson explains that moving outside city limits can leave a license requirement if employees still enter Tucson for work or deliveries. Identify the services that continue in the city and ask the licensing team to confirm what applies before closing the account."
+  ],
+  "sacramento-ca": [
+    "Sacramento Business Operations Tax",
+    "https://www.cityofsacramento.gov/finance/revenue/business-operations-tax",
+    "Sacramento uses a Business Operations Tax certificate and identifies a home occupation permit for businesses operated from a residence. If you are moving to commercial space, bring both addresses and the move date. Confirm the account and zoning steps for the new site."
+  ],
+  "atlanta-ga": [
+    "Atlanta Occupational Tax Certificate application",
+    "https://www.atlantaga.gov/government/departments/finance/office-of-revenue/apply-for-a-new-business-occupational-tax-certificate",
+    "Atlanta’s guidance distinguishes businesses with a city location from those that do business in Atlanta without a Georgia office. Bring work sites, receipts by location and prior filings so the advisor can explain which receipts to review and whether the certificate needs updating."
+  ],
+  "kansas-city-mo": [
+    "Kansas City, Missouri business license and zoning clearance",
+    "https://bizcare.kcmo.gov/kcmobusinesslicense",
+    "Kansas City’s BizCare guide addresses zoning clearance for new locations and moves, and asks for prior-year gross receipts for renewal. Confirm the site is in Kansas City, Missouri, reconcile receipts and assign responsibility for zoning clearance, the license update and renewal."
+  ],
+  "mesa-az": [
+    "Mesa general business license and Arizona TPT",
+    "https://www.mesaaz.gov/Business-Development/Licensing/Mesa-General-Business-License",
+    "Mesa’s general business license and the Arizona transaction privilege tax license are separate. Bring current licenses, each address and activity by site, and ask the advisor to confirm that the Mesa location appears on the applicable state license."
+  ],
+  "raleigh-nc": [
+    "Raleigh activity-specific permits and zoning",
+    "https://raleighnc.gov/doing-business/services/permits-and-licenses",
+    "Raleigh directs new businesses to check zoning and lists permits that depend on the activity. Before signing a lease, take the address and planned use to city staff, then ask your advisor to review the state tax accounts and city permits separately."
+  ],
+  "colorado-springs-co": [
+    "Colorado Springs Sales Tax license rules by location",
+    "https://codelibrary.amlegal.com/codes/coloradospringsco/latest/coloradosprings_co/0-0-0-3808",
+    "Colorado Springs’ code generally requires a city sales tax license for each location selling taxable goods or services, subject to exemptions. For a second site, bring sales records by address. Ask who checks the city and state registrations and maintains the sales and use tax reconciliation."
+  ]
 }

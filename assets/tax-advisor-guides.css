@@ -35,3 +35,27 @@
   .tax-guide { padding-top: 90px; }
   .tax-guide th, .tax-guide td { padding: 7px; }
 }
+.tax-guide .tax-advisor-proposals { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 275px), 1fr)); gap: 16px; }
+.tax-guide fieldset { min-width: 0; border: 1px solid #d7e1e6; border-radius: 8px; padding: 16px; }
+.tax-guide legend { font-weight: 700; padding: 0 8px; }
+.tax-guide fieldset label { display: block; margin-bottom: 12px; font-weight: 600; }
+.tax-guide fieldset input:not([type="checkbox"]), .tax-guide fieldset textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  margin-top: 4px;
+  background: white;
+  border: 1px solid #758b96;
+  border-radius: 4px;
+  font: inherit;
+}
+.tax-guide output { display: block; margin: 12px 0; font-weight: 700; }
+.tax-guide button { margin-top: 16px; }
+@media print {
+  body:has([data-print-worksheet]) > .nav,
+  body:has([data-print-worksheet]) > .footer,
+  .tax-guide [data-print-worksheet] { display: none; }
+  .tax-guide { width: 100%; padding: 0; }
+  .tax-guide fieldset { break-inside: avoid; }
+}
