@@ -1,0 +1,2002 @@
+[
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "Who is responsible for turning a cost segregation report into entries on a federal tax return?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "What should I give my tax preparer along with a cost segregation report?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "Can my preparer enter study totals by recovery period or do they need every asset from the report?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "How should my preparer reconcile the study totals with the property basis already on our books?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "What fields should a depreciation import include for cost segregation assets?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "Which parts of Form 4562 may be affected by a cost segregation study?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "How do I reconcile the first depreciation schedule after a study to the schedule from the prior year?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "Should the cost segregation team include land in the asset schedule delivered to my preparer?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "What should I do if a study arrives after my preparer has completed the return draft?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "When should the owner, study preparer and tax preparer meet to review a report?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "How can I tell whether my preparer actually implemented my cost segregation report?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "What should the study provider do when the preparer disputes the proposed treatment of one component?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "How do I correct a duplicated asset imported from a cost segregation report into tax software?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "What should I preserve when migrating a cost segregation schedule to a new tax preparation firm?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "What should I do if the study report and my closing statement show different acquisition dates?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "Can I implement only the well-supported portion of a cost segregation report?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "What should I do if the final report is delivered while I am on extension?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "How does a study change the fixed asset records my bookkeeper maintains?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "When does a study require separate federal and state depreciation ledgers?"
+  },
+  {
+    "topic": "Implementing a study on a tax return",
+    "question": "What should I ask an advisor to verify before authorizing e-filing of a return with cost segregation?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "What is the difference between a recovery period and a depreciation method after cost segregation?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "How do the half-year and mid-quarter conventions change first-year depreciation on reclassified assets?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "How can a late-year acquisition trigger the mid-quarter test for my other depreciable assets?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "Which property is excluded from the mid-quarter test after cost segregation?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "How does the mid-month convention apply to the building balance left after a study?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "Can a cost segregation study change depreciation when I elect straight line for a property class?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "What is the difference between general depreciation and the alternative depreciation system after segregation?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "How does a short tax year affect the depreciation on reclassified components?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "What changes when a taxpayer elects the 150 percent declining-balance method?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "When does regular MACRS depreciation switch from declining balance to straight line?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "Do land improvements use the same depreciation convention as the building?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "How do I recover the remaining basis of assets for which I claim only partial bonus depreciation?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "What depreciation information should a report provide when the taxpayer uses ADS?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "How does an asset's acquisition date differ from its recovery period for depreciation?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "How can my preparer verify the correct MACRS percentage table for a newly classified asset?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "How does a property class election affect similar assets bought for unrelated properties?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "Why can two assets with the same recovery period generate different first-year deductions?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "How does depreciation convention affect the last year when a segregated asset is retired?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "How are rounding differences between tax software and a cost segregation estimate reconciled?"
+  },
+  {
+    "topic": "MACRS methods and conventions",
+    "question": "Can straight-line depreciation on the books coexist with accelerated depreciation on the tax return?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "What evidence shows an apartment was ready and available for rent before the first tenant moved in?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "Can different floors of a building have different placed-in-service dates after cost segregation?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "When is a newly renovated rental considered ready if advertised before furniture is installed?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "How should I substantiate an equipment placed-in-service date that differs from the building opening date?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "Does a permit sign-off by itself establish that a property is placed in service?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "When is a commercial building placed in service if I acquire it with tenants already in place?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "How does a delayed certificate of occupancy affect depreciation start dates?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "Can an apartment unit be placed in service during a staged lease-up?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "How should a report handle the gap between substantial completion and the first business operation?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "What date applies when a tenant improvement is finished but the tenant is waiting for equipment?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "How do I distinguish a brief trial opening from the start of regular operations?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "Can outdoor improvements be placed in service before the building they serve?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "How does a gradual conversion from personal occupancy to rental use affect the depreciation dates?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "How do I document when new equipment became operational after a delivery and installation delay?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "What happens to the placed-in-service date when a rental is temporarily vacant between tenants?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "Can the first availability date differ from listing dates across booking platforms?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "How are donated or inherited assets dated when the recipient first puts them into a business?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "When is a down payment or equipment deposit relevant to the depreciation start date?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "How do I reconstruct placed-in-service dates when project records are incomplete?"
+  },
+  {
+    "topic": "Placed-in-service dates",
+    "question": "What date should a preparer use for a later security or access-control system installed in an operating property?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "Why does a cost segregation study establish asset classifications without determining bonus depreciation eligibility?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "Which acquisition and placed-in-service dates determine federal bonus depreciation treatment?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "What should a preparer check in a binding written contract signed near a bonus depreciation law change?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "How do federal bonus depreciation rules apply to used assets acquired with a building?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "Can used furniture qualify for bonus if the current owner used it before acquiring it?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "What should a buyer verify about related-party ownership before modeling bonus depreciation?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "When can a taxpayer elect out of bonus depreciation for certain recovery classes?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "How does a property-class election out of bonus affect another purchase made in the same tax year?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "Can I claim bonus on a building remodel completed in phases?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "How do I model bonus depreciation when my components have different placed-in-service dates?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "What happens if my preparer claimed bonus on a class that had a valid election out?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "How is cost basis adjusted before computing a bonus depreciation deduction?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "How does bonus depreciation interact with a taxpayer's ADS requirement?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "Can a building with a long recovery period benefit from bonus on shorter-life components?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "What happens to federal bonus depreciation after I sell a component deducted with bonus?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "How should bonus depreciation be displayed when comparing studies delivered in different tax years?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "How can I compare a bonus depreciation scenario with a regular MACRS scenario over five years?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "Can I model bonus depreciation if I have not yet confirmed that a used asset qualifies?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "How does a transition election for a bonus depreciation law change interact with placed-in-service year?"
+  },
+  {
+    "topic": "Federal bonus depreciation",
+    "question": "How can a property owner's federal bonus election affect its partners or shareholders differently?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "How do I compare Section 179 expensing and bonus depreciation for the same asset?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "Which elements of qualified real property can my preparer evaluate for Section 179?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "How does the taxable-income limitation affect a Section 179 deduction?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "How is the Section 179 phaseout calculated when my business has multiple property purchases?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "How do Section 179 amounts pass from a partnership to its owners?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "What happens if a shareholder receives a Section 179 deduction but cannot currently use it?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "Can a noncorporate landlord claim Section 179 on a leased property component?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "What changes when an asset drops below the required business-use percentage after Section 179 expensing?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "Where should I track Section 179 carryforwards alongside depreciation schedules?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "Does electing Section 179 on one asset prevent bonus on the remaining eligible basis?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "How should my preparer consider Section 179 before applying regular MACRS depreciation?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "What information should a report provide to screen an asset for Section 179 eligibility?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "Does a Section 179 election change how I compare state and federal tax results?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "When might a Section 179 election leave a different amount of depreciation for later years?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "How does an asset disposal affect a suspended Section 179 deduction?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "Can Section 179 treatment be changed later if my income forecast was incorrect?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "How do active-trade-or-business requirements affect the choice to expense a rental component?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "Can I expense part of an asset's eligible basis under Section 179 and depreciate the rest?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "What acquisition facts rule out a Section 179 purchase deduction involving a related party?"
+  },
+  {
+    "topic": "Section 179 and expensing choices",
+    "question": "How should a preparer compare Section 179 with a repair deduction before posting study results?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "What must a commercial tenant improvement satisfy to be qualified improvement property?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "Why does it matter whether the building was first placed in service before the improvement?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "How can a single tenant improvement project contain both QIP and non-QIP costs?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "How should a study separate expansion costs from interior improvements?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "What is the difference between QIP and a shorter-life asset installed during the same renovation?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "Who analyzes improvement basis when a tenant pays for work and receives a landlord allowance?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "Can a building acquired with existing tenant improvements treat those bought improvements as the buyer's QIP?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "How do I document the timing of an interior remodel when the prior owner first opened the building?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "How should a cost segregation study handle escalator work in a tenant buildout?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "Why can a renovation to a residential or mixed-use property require a separate QIP analysis?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "Can a study classify removable fixtures in a commercial interior that is otherwise QIP?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "What kind of work can implicate the internal structural framework exclusion from QIP?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "How should I compare QIP recovery when my business elected out of interest limitations under Section 163(j)?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "Can I identify QIP after a commercial property has changed from owner-occupied to leased?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "How does a tenant allowance affect the amount that can be entered on the tenant's depreciation schedule?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "Which construction records distinguish an original fit-out from a later improvement?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "Can part of a floor be QIP when the rest of the project includes a building enlargement?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "How should a study treat an interior improvement paid by a tenant that also serves common areas?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "How do I avoid duplicating landlord and tenant depreciation estimates on the same project?"
+  },
+  {
+    "topic": "Qualified improvement property and tenant work",
+    "question": "Can a commercial property's new owner claim a different depreciation treatment for tenant work performed after acquisition?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "How do I separate a deductible repair from a capitalized improvement in a cost segregation project?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "What is the unit of property for applying repair rules to building systems?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "How do betterment, restoration and adaptation tests apply to an older rental renovation?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "Can a cost segregation study identify costs the owner already deducted as repairs?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "How does the de minimis safe harbor affect assets that appear in a study?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "What evidence supports the dollar threshold used for my de minimis safe harbor election?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "How do I tell whether maintenance qualifies for the routine maintenance safe harbor?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "What should a small taxpayer check before using the building improvement safe harbor?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "How do I prevent a contractor invoice from being both expensed as a repair and depreciated as a component?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "Can an expenditure be capitalized even when its component has a shorter recovery period?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "What tax records distinguish deferred maintenance at purchase from repairs after acquisition?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "How do I apply the repair rules when one project includes patching and replacing parts of a building?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "Can an insurance payout change the repair-versus-improvement analysis after property damage?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "How should a report handle a contractor credit received after renovation costs were recorded?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "Do invoice line items control tax treatment if they combine repair and replacement labor?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "How do material and supply deductions interact with identified asset costs?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "How can I screen for building restoration when the work affected only part of a system?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "How should a preparer document a conclusion that a normally recurring task is expected to repeat?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "Should I update depreciation schedules when a past repair was incorrectly capitalized?"
+  },
+  {
+    "topic": "Repairs, capitalization and safe harbors",
+    "question": "What facts determine whether a newly acquired building needed work to become useful for my business?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "When can cost segregation on an older property require Form 3115?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "How do I distinguish a depreciation method change from a factual correction?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "When might an amended return be considered instead of filing Form 3115?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "What facts determine whether an impermissible depreciation method has been adopted?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "Does a prior change on the same asset limit a new automatic method change?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "How can a preparer identify the applicable designated change number for a cost segregation correction?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "Does owning the property at the start of the year affect method change eligibility?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "Can a cost segregation method change be filed when the asset was sold before the proposed change year?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "How do the method change rules work if ownership changes during the year?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "Can I file a single Form 3115 for depreciation corrections on multiple properties?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "Who files Form 3115 when a partnership owns the building?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "How should a taxpayer handle a depreciation method change while under IRS examination?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "What is the difference between automatic and nonautomatic accounting method changes?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "How does a lower-tier entity's method change reach its upper-tier owners?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "Which prior-year depreciation returns should I give the preparer before a method change?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "How does a short tax year change the timing of a cost segregation accounting method change?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "What facts may prevent a method change from receiving audit protection?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "Can I make a method change on assets acquired from a predecessor using carryover basis?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "How should a preparer handle different accounting methods adopted for assets in a single building?"
+  },
+  {
+    "topic": "Accounting methods and Form 3115 eligibility",
+    "question": "What records support an accounting method change when the original preparer has retired?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "How does the Section 481(a) adjustment avoid taking depreciation twice?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "What period is covered by a catch-up depreciation calculation?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "How are depreciation amounts compared as of the start of the change year?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "Why can a cost segregation method change create a positive Section 481(a) adjustment?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "How is a negative Section 481(a) adjustment reported on a federal return?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "How do spread rules apply when a depreciation change increases taxable income?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "Can a Section 481(a) adjustment be limited by passive loss or basis rules?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "How should a preparer reconcile the current-year depreciation deduction to the catch-up adjustment?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "What schedules should accompany a Form 3115 sent with the taxpayer's return?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "When should the duplicate copy of Form 3115 be filed?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "What changes if I file the return electronically with a depreciation method change?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "How can I prove the duplicate Form 3115 was sent by the applicable deadline?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "How does a bonus depreciation election affect the catch-up computation?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "Can a state require a different Section 481(a) amount than the federal return?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "How do I handle assets from the same study that generated positive and negative adjustments?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "How should a preparer document assumptions for a fully depreciated asset that was misclassified?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "What happens to a remaining positive adjustment if the property or business is sold?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "How can I check that the asset register matches an adjustment filed in a prior year?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "How should revised source documents be handled after a Form 3115 has been filed?"
+  },
+  {
+    "topic": "Section 481(a) adjustments and filing mechanics",
+    "question": "Can a missed Section 481(a) adjustment be corrected in a later year?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "Can depreciation from cost segregation create a passive loss that I cannot use this year?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "Where are passive losses from a segregated rental carried forward?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "Can passive depreciation losses in one rental offset passive income from a different activity?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "How does the rental real estate special allowance interact with depreciation deductions?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "How does active participation differ from material participation?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "What role does Form 8582 play when a cost segregation study generates losses?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "Can an owner materially participate in one rental activity but have passive losses from another?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "What happens to suspended passive losses if I make a later real estate professional election to group rentals?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "When can suspended passive losses be released on a disposition?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "How is the result different if the rental is sold to a related party?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "What happens to suspended passive losses if only part of an activity is sold?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "Can a taxpayer use passive income from a publicly traded partnership to absorb a rental loss?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "How do the self-rental rules affect using losses from a building leased to my business?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "Do personally guaranteed loans make rental depreciation losses nonpassive?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "How can I forecast when an accelerated rental loss might become usable?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "How does a change from passive to nonpassive treatment affect losses carried from earlier years?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "How can a spouse's participation affect whether a rental activity is passive?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "What should I check if tax software allocates a study-generated rental loss to the wrong activity?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "Can I still use depreciation deductions after converting a property from a rental to personal use?"
+  },
+  {
+    "topic": "Passive loss treatment",
+    "question": "How should an advisor evaluate passive losses when moving a rental operation into a new entity?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "What two annual time tests should I review for real estate professional status before buying a study?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "How do employee hours count toward the real estate professional tests?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "Can two spouses combine their hours to qualify as a real estate professional?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "How does material participation apply after one spouse qualifies as a real estate professional?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "What documents can support the hours spent managing a rental?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "Do time spent researching purchases and time spent managing an existing rental count the same way?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "Can most property operations be delegated without affecting my material participation conclusion?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "How should I document simultaneous work on more than one building?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "What is an election to treat rental real estate interests as a single activity?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "How can a rental grouping election affect suspended losses when one property is sold?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "Can a personally managed building be grouped with one operated by a professional property manager?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "Should I evaluate prior-year grouping before ordering a cost segregation study?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "What activities should owners distinguish when preparing participation logs?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "How do participation tests work if an owner buys a rental near year-end?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "Can hours spent by a spouse who does not hold title count for material participation?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "How does a transfer to a partnership affect the participation records I keep?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "How do former passive activity rules affect deductions after becoming a real estate professional?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "Can I amend an earlier year to change how my real estate activities are grouped?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "How should a real estate agent separate brokerage work from personal investment activity in an hours log?"
+  },
+  {
+    "topic": "Real estate professional and participation rules",
+    "question": "How can an audit examine whether participation records support the claimed depreciation loss treatment?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "What order should a preparer apply ownership basis, at-risk and passive loss limits?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "How does debt affect a partner's basis before applying a cost segregation loss?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "Why can an S corporation shareholder have taxable income even if the company reports a depreciation loss?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "Can an S corporation shareholder count a personal loan guarantee as direct debt basis?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "What makes a mortgage qualified nonrecourse financing for rental real estate at-risk purposes?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "How does a change in my at-risk amount affect prior losses released by cost segregation?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "Can a distribution after cost segregation reduce how much loss I may deduct?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "Where should I track a loss disallowed for lack of partner basis versus a suspended passive loss?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "How can the excess business loss limitation affect a large otherwise allowable deduction?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "What year can an excess business loss amount affect a subsequent return?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "Can depreciation deductions create a net operating loss for an entity taxed as a C corporation?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "How do NOL carryforwards change the economic value of taking depreciation earlier?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "Can a rental depreciation deduction affect the calculation of net investment income tax?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "What interaction should an advisor check between accelerated deductions and qualified business income?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "How do I model an interest limitation and accelerated depreciation on the same property forecast?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "Can a lender's loss protection agreement reduce my amount at risk?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "How might debt refinancing affect whether I can use suspended cost segregation deductions?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "What happens if my at-risk amount becomes negative after I deduct a loss?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "What information should a limited partner ask for before estimating how much of a depreciation loss is usable?"
+  },
+  {
+    "topic": "At-risk, basis and other loss limitations",
+    "question": "How do I track limits independently when I own similar rental properties through different entities?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "How can I check whether my state follows federal bonus depreciation for a particular tax year?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "What is a state bonus depreciation addback and how does it affect later years?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "How do state subtraction adjustments differ from regular state depreciation?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "What is the practical difference between fixed-date and rolling conformity for cost segregation?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "How should a preparer track state basis for assets fully depreciated on the federal return?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "How do I maintain state depreciation schedules for a property partnership with nonresident owners?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "What should I do when my resident state and the property state treat bonus depreciation differently?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "Can a state conform to federal MACRS classes while decoupling from federal bonus?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "How do I check state conformity with a separate federal Section 179 deduction?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "How do I track state adjustments if the return uses a composite filing?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "Can a state require a separate election out of bonus depreciation?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "How should I model state depreciation differences if I plan to move before the building sale?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "What state adjustments should an advisor check when a property changes entity ownership?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "How can an apportioned multistate business reconcile accelerated depreciation with its state filing positions?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "How does a state pass-through entity tax election affect the cost segregation model?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "What if my preparer added back bonus depreciation but omitted later state recovery deductions?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "What sources should a multistate owner retain to prove the conformity rules used?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "How can a later state law change affect depreciation for property already on the register?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "Why should a model compare state gains after disposition as well as first-year state tax?"
+  },
+  {
+    "topic": "State conformity and multistate filing",
+    "question": "How do I distinguish an income tax depreciation adjustment from local assessed value?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "How does cost segregation change the tax analysis when I sell the whole building?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "What is the difference between Section 1245 recapture and unrecaptured Section 1250 gain?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "Can selling for less than the original purchase price still create depreciation recapture?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "How should a buyer and seller allocate the sales price among asset classes at closing?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "How does a sale of furniture with the building affect gain reporting?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "What information from a study helps the preparer complete Form 4797?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "How does bonus depreciation change the adjusted basis of a component sold before the property?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "What is the effect of allowed or allowable depreciation if my preparer skipped a deduction?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "How can I estimate the tax effect of selling in two years versus holding for ten years?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "Why should I track the resale value of a component separately from its acquisition cost?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "Can a loss on one component cancel ordinary recapture on another component?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "How do selling expenses affect the comparison of gain and recapture after a study?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "Can cost segregation change the character of taxable income without changing total sale proceeds?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "How does a decline in market value affect the recapture analysis for equipment?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "What tax consequences should I model before selling a property in a year with suspended losses?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "How do installment payments affect the timing of depreciation recapture?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "What records support allocation to components when a sales contract lists one total price?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "How can a sales-price adjustment after closing affect gain and depreciation recapture schedules?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "What should an owner ask a preparer to check when federal and state asset basis differ at sale?"
+  },
+  {
+    "topic": "Sale modeling and depreciation recapture",
+    "question": "How does a taxable redemption of a property-owning interest differ from selling the underlying assets?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "When can replacing part of a building raise a partial disposition question?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "How does a cost segregation report help estimate the basis of a retired roof?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "What proof shows a component was removed rather than repaired or left in place?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "What is the difference between a partial disposition election and routine retirement of a separately listed asset?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "When should the preparer reflect a partial disposition election on the return?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "Can a casualty trigger a disposition issue for part of a building?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "How do I determine the remaining basis of a retired component with incomplete original invoices?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "How can a project estimate be used to reconstruct the basis of a replaced building system?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "How do I resolve a prior study that groups several components when only one is removed?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "What should I do if a contractor credits scrap value when replacing a depreciable component?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "How do I track the removal of assets in a building where the remainder stays leased?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "How is the old component handled if a replacement goes into service in a later tax year?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "Can a partial disposition be reported if the replacement did not require a full shutdown?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "When might a general asset account election affect retirement treatment?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "How can a retirement create a book loss different from the tax loss?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "Can I claim a partial disposition and separately capitalize the replacement asset?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "What records help the preparer trace renovation plans to the asset being retired?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "How do I handle dismantled and stored assets I may reinstall later?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "How should a preparer track a group of equipment replaced by one integrated unit?"
+  },
+  {
+    "topic": "Partial asset dispositions and retirements",
+    "question": "What are the consequences if past retirements were never removed from the depreciation register?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "Can a Section 1031 exchange defer tax on every component identified in a cost segregation report?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "How does the federal real-property definition for an exchange differ from depreciation classification?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "Which records help a preparer identify personal property transferred with replacement real estate?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "How does the exchange carryover basis differ from new basis for depreciation?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "Can a replacement property study allocate both exchanged basis and excess basis?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "How should I reconcile a qualified intermediary statement with depreciation schedules?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "How do separately paid closing costs affect depreciable basis after an exchange?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "How does cash or other non-like-kind property affect an exchange with segregated components?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "What happens when the relinquished property's cost segregation schedule cannot be located?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "How should a preparer evaluate an exchange when the owner completed renovations shortly before selling?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "Does receiving insurance proceeds require a review of Section 1033 treatment?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "How can a condemnation award affect the tax treatment of a previously segregated property?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "What does a preparer need to reconcile an involuntary conversion and the new property basis?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "How can an installment sale leave immediate tax due even before most proceeds are received?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "How do seller-financed payment schedules affect comparisons of a study's prior-year benefits?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "What facts distinguish a qualified exchange from a regular sale followed by a purchase?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "What should the study provider receive when an exchange includes multiple replacement properties?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "How can I model a delayed exchange with a related party after cost segregation?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "How can a preparer distinguish proceeds for voluntary improvements from compensation for a taken asset?"
+  },
+  {
+    "topic": "Exchanges, installment sales and involuntary conversions",
+    "question": "What documentation is needed when a replacement property is bought before the relinquished property is transferred?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "Who owns the depreciation deduction when a partnership holds the real estate?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "How can a partner get a different depreciation allocation from the partnership's general ratio?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "How should a preparer handle contributed property with tax basis different from fair market value?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "What is a Section 704(c) layer and how can it affect depreciation allocation?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "How can the method chosen for Section 704(c) affect timing among partners?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "What is the effect of a Section 754 election after buying an interest in a property partnership?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "How should a study distinguish common inside basis from a buyer's Section 743(b) adjustment?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "How does a Section 734(b) adjustment from a distribution differ from a partner-specific adjustment?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "Can a study support a buyer's special depreciation adjustment without changing other partners' schedules?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "How does a partnership revaluation create layers that affect later depreciation allocations?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "Which depreciation information should a partner request from a K-1 workpaper package?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "How should a partnership treat a new capital contribution that funds improvements to existing property?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "How can guaranteed payments and allocations complicate a partner's modeling of depreciation benefits?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "What should be checked when a study is delivered after a partner joins midyear?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "How can a property-owning partnership set allocations for changes in ownership percentages during the year?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "How should a partnership distinguish tax capital from outside basis when forecasting deductions?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "What is the effect of a partnership termination or merger on previous depreciation schedules?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "How can a partnership's election out of bonus depreciation affect an incoming partner's forecast?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "What should a partner verify before relying on property-level depreciation from an upper-tier fund?"
+  },
+  {
+    "topic": "Partnership ownership and special basis adjustments",
+    "question": "How might a partnership distribution in kind change a recipient's basis schedule for segregated assets?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "Does a disregarded LLC change who claims cost segregation depreciation?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "How should I transfer a fixed asset register when contributing a rental property to a corporation?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "Can electing S corporation status affect the tax benefit of an earlier study?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "What changes when a building owner leases the property to their operating corporation?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "How does selling corporate stock differ from selling the building for cost segregation purposes?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "How can a deemed asset sale election affect a buyer's depreciation baseline?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "Who claims depreciation when spouses hold a rental jointly without a formal entity?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "How should tenants in common track their own basis after a shared study?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "How can a grantor trust affect who reports a rental's depreciation?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "What should a preparer check when a non-grantor trust allocates depreciation to beneficiaries?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "How can a cost segregation deduction affect a trust's distributable net income?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "What records are needed when a trustee replaces an asset formerly held by the decedent?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "How do tax-exempt use rules affect a study on a building leased to a nonprofit or government tenant?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "What should a hospital partnership check if it includes a tax-exempt investor?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "Can a REIT use a cost segregation report in its depreciation and distribution forecasts?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "How does separating land ownership and improvement ownership affect the study's basis reconciliation?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "How should a property owner handle a transfer between commonly owned entities?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "What is the cost segregation implication of a change from single-member to multi-member LLC status?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "How should a tax advisor evaluate cost segregation when a property is held in a retirement account?"
+  },
+  {
+    "topic": "Entity changes, trusts and ownership structures",
+    "question": "How do equipment leases and building ownership determine which party may depreciate a component?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "How does average customer use affect whether a short-term rental is treated as a rental activity for passive loss purposes?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "How do substantial guest services affect where short-term rental income is reported?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "Why can the average-stay test and the self-employment tax analysis reach different conclusions?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "How should I calculate average days of customer use from multi-platform booking data?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "How does an owner-occupied short-term rental separate business and personal asset use?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "Can a short-term rental without full-year operations support material participation?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "How should a host record time spent coordinating cleaners, guests and repairs?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "Can activities at different short-term rentals be grouped when testing participation?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "Who counts as a tenant if a corporate customer books rooms for rotating employees?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "How should host use between bookings be separated from repair and maintenance days?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "How do owner discounts to friends and family affect personal-use accounting?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "What happens when a rental advertised for short stays takes a single long booking?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "How should a preparer analyze cost segregation when a short-term rental is converted to a year-long lease?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "Does an STR permit show that rental activity began for federal depreciation purposes?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "How can a host reconcile refunded reservations to rental use logs?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "What records support a position that cleaning services are separate from guest services?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "Can depreciation differ between a building used for lodging and a typical residential rental?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "How should a preparer allocate property costs when a duplex unit is exclusively used for short stays?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "What should a host check about local lodging tax collections before forecasting rental cash flow?"
+  },
+  {
+    "topic": "Short-term rental tax classification",
+    "question": "How do booking payment timing and rental availability affect the depreciation forecast in different ways?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "What basis applies when I convert a former home to a long-term rental?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "How should a preparer value furniture already owned personally when it enters rental use?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "What evidence supports fair market value on a conversion date?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "What can happen when a rented home is converted back to personal use after a study?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "How can use of a rental by the owner trigger vacation-home deduction limits?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "What tax treatment should I review if I rent a residence for fewer than 15 days?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "How do I allocate shared components when only one room of a house is rented?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "How does a below-market lease to a relative affect depreciation planning?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "Can I depreciate improvements installed before I convert an inherited house to a rental?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "What is the effect of temporarily removing a rental from service during renovations?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "How can I distinguish vacant days available for rent from days blocked for personal use?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "How do I allocate basis between an owner-occupied unit and a separately rented unit?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "What should I model if I might sell a former home after taking rental depreciation?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "How can home sale exclusion rules interact with depreciation after a rental conversion?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "What evidence helps allocate expenses between a rented suite and shared household space?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "How do the rules work when I rent one house but personally occupy an accessory dwelling unit?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "Can a rental transferred back to a home office continue depreciating any assets?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "How do I preserve conversion records when I delay ordering a study for several years?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "How does a change in the rented fraction of a property affect existing depreciation schedules?"
+  },
+  {
+    "topic": "Residential rental use and conversions",
+    "question": "How should I handle assets moved from one rental to a different property I own?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "Does inherited property get a new basis for a cost segregation study?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "What basis records are needed when a beneficiary takes ownership after an estate administration?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "How can the alternate valuation date affect a study for inherited real estate?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "Can a surviving spouse get a different basis adjustment depending on community property treatment?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "How should an advisor allocate basis if only a partial interest was included in an estate?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "What is the difference between a new study on inherited basis and continuing the decedent's schedule?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "Can a beneficiary rely on a prior estate appraisal to split land and improvements?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "How does carryover basis affect a cost segregation study after a gift?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "How are gain and loss basis rules applied when the donor's basis exceeds the gift date value?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "Can gift tax paid affect the depreciable basis of the property I receive?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "Should a report separately identify an inherited building and improvements made after distribution?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "How might a transfer incident to divorce affect the recipient's depreciation register?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "What prior tax returns should a divorcing owner collect to preserve basis information?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "How do I determine ownership fractions when siblings inherit a property together?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "What happens to the decedent's suspended passive losses when property basis increases at death?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "What should be considered before gifting a building with suspended passive losses?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "How can a life estate affect depreciation modeling when ownership interests change?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "What should an heir check before commissioning a study on a property the estate plans to sell?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "How do I handle a report when part of an inherited building interest is later bought from a sibling?"
+  },
+  {
+    "topic": "Gifts, inheritances and marital transfers",
+    "question": "How should a trust keep basis paperwork for assets distributed to multiple beneficiaries on different dates?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "How can a rehabilitation credit reduce depreciable basis in a building that receives a cost segregation study?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "What should a preparer verify before modeling both a historic rehabilitation credit and accelerated depreciation?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "Can a clean energy investment credit change the basis that the study allocates?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "How should a study separate solar assets eligible for review from the roof they sit on?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "How does a Section 179D deduction affect the basis of energy-efficient building property?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "What documentation helps reconcile an energy efficiency claim against construction invoices in a study?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "How could a transfer of an energy credit affect the basis reconciliation?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "What should I model when a state incentive imposes a separate basis adjustment or recapture condition?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "How do grants for construction affect the depreciable costs identified in a study?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "Can qualified opportunity fund reporting affect how an investor models depreciation from a building?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "How does a Section 163(j) real property trade or business election affect property subject to ADS?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "Can a taxpayer use cost segregation to identify assets outside the classes subject to an ADS election?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "How should a preparer compare interest deductibility against depreciation lost under an election?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "What should a manufacturer check before evaluating the qualified production property deduction?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "How can mixed production and office space affect an eligible-use allocation?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "Can a manufacturer compare the qualified production property deduction with regular cost segregation?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "How do clean energy financing arrangements affect who owns the equipment for depreciation?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "How should a model account for an incentive triggered by new construction when the project is placed in service in phases?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "What should be checked when equipment is financed through a tax credit partnership?"
+  },
+  {
+    "topic": "Credits, incentives and special depreciation regimes",
+    "question": "How can mortgage subsidies affect cash flow without necessarily changing the fixed-asset classifications?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "How should I use a depreciation schedule after a fire damages only part of a property?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "Can business interruption proceeds be kept separate from property damage proceeds?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "What evidence will help document the pre-casualty basis of a destroyed component?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "How should a preparer distinguish insurance proceeds for a building from proceeds for its equipment?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "Can rebuilding after a storm produce several new placed-in-service dates?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "What should I track when replacing damaged assets that were fully depreciated?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "How do salvage receipts affect the loss analysis for equipment removed after a flood?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "Can an engineering report document damage without settling the tax deduction amount?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "How should a study account for rebuilding to a higher standard than the property had before?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "How do I track depreciation during a shutdown that is temporary rather than permanent?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "What happens to the depreciation register when a leased property suffers a casualty mid-lease?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "How should I organize contractor invoices when insurance covers some work but not later upgrades?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "What costs should I separate when demolishing a structure after acquiring the site?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "How do demolition rules affect the basis of the land when improvements are removed?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "Can selective demolition during a renovation be analyzed differently from demolition of an entire structure?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "What facts help establish when an asset was permanently abandoned?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "How should I handle staged demolition when other parts of the building remain operational?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "What should I tell the study provider if a building is being rehabilitated after condemnation?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "How do I organize federal and state records after receiving a retroactive insurance settlement?"
+  },
+  {
+    "topic": "Casualties, insurance and redevelopment",
+    "question": "What is the difference between a casualty-driven basis adjustment and a cost segregation allocation?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "How can I compare tax depreciation projections with straight-line depreciation in financial statements?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "How does a cost segregation study affect deferred tax calculations for a corporation?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "What happens to estimated tax payment planning if I order a study during the year?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "Can a depreciation deduction change my quarterly cash needs without reducing the property's debt service?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "How should a lender underwrite depreciation when it is a noncash expense?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "What happens to a tax savings forecast if the applicable marginal rate changes before the deduction is used?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "How do I calculate incremental depreciation against the no-study baseline without double counting?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "How can I compare first-year savings with future deductions forgone after acceleration?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "What assumptions should I ask for when someone presents net present value from a study?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "How should alternative hold periods be represented in a cost segregation breakeven analysis?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "How do I compare an up-front study fee with continuing tax preparation costs?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "Which forecast assumptions are most sensitive when the property is losing money?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "How should a buyer model cost segregation in a purchase decision before the price allocation is final?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "Can a study be worthwhile if only some deductions are usable in year one?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "What is a conservative scenario when neither the sale date nor the tax bracket is known?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "How should depreciation affect a cash flow model when I am likely to refinance instead of sell?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "What should a tax advisor check before budgeting a refund based on a reported depreciation deduction?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "How does a carryforward affect the time value of potential tax benefits?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "How should I record which projection assumptions changed when the report was implemented?"
+  },
+  {
+    "topic": "Book reporting, forecasting and verification",
+    "question": "What documents help reconcile forecast, filed tax treatment and later sale reporting across firms?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "How should I respond if the IRS requests the cost segregation report and depreciation workpapers?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "Which documents should an owner retain after selling a property that had a study?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "How should I organize source records so an examiner can trace totals to the filed return?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "Can a preparer correct an asset classification if a filing notice points out a conflicting recovery period?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "What should I do if an IRS inquiry covers years before my study was implemented?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "What should a partnership review before filing an administrative adjustment request for study-related errors?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "How does a partnership audit adjustment differ from a revised K-1 request?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "When should an owner involve a representative before responding to a depreciation notice?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "What support should a study provider deliver when an examiner challenges a sampling approach?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "How can I reconstruct the audit trail when asset data was overwritten after a software migration?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "What should I do if an amended return changes the amount of depreciation considered in a later sale?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "How should I preserve earlier report versions after a study is revised?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "What records should I retain if an examiner asks which depreciation elections were made?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "How should a taxpayer respond when the appraisal and study allocate different amounts to land?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "How can my preparer map disputed study items to photos, invoices and fixed asset entries?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "When should the owner request a written explanation for a prior preparer's classification decision?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "What are the consequences of a state notice when the federal schedule was correct?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "How can an owner check if professional audit support is included in a study agreement?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "What should be included in a handoff memo for an owner facing an ongoing examination?"
+  },
+  {
+    "topic": "Notices, return corrections and records retention",
+    "question": "How should I document a change in treatment after receiving a federal or state audit determination?"
+  }
+]

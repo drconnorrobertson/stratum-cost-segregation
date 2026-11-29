@@ -1,0 +1,143 @@
+const fs = require('node:fs');
+const path = require('node:path');
+
+const origin = 'https://www.stratumcostsegregation.com';
+const hub = '/cost-segregation-questions/';
+const booking = '/cost-seg-discovery/';
+const date = '2026-11-29';
+const data = path.join(__dirname, '../content/cost-segregation-questions');
+const esc = value => String(value).replace(/[&<>"']/g, char => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+}[char]));
+const link = (url, label) => `<a href="${esc(url)}">${esc(label)}</a>`;
+const list = links => `<ul>${links.map(item => `<li>${link(item.url, item.label)}</li>`).join('')}</ul>`;
+const slugify = value => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const book = '<p><a class="btn btn-gold" href="' + booking + '">Book a Cost Seg Discovery Call</a></p>';
+const words = html => (html.replace(/<[^>]*>/g, ' ').match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu) || []).length;
+
+module.exports = function publishCostSegregationQuestions(output) {
+  const home = fs.readFileSync(path.join(output, 'index.html'), 'utf8');
+  const nav = home.match(/<nav class="nav"[\s\S]*?<\/nav>/)?.[0];
+  const footer = home.match(/<footer class="footer"[\s\S]*?<\/footer>/)?.[0];
+  if (!nav || !footer) throw Error('Missing shared Stratum navigation');
+  const fileFor = url => path.join(output, url.slice(1), 'index.html');
+  const sitemap = path.join(output, 'sitemap.xml');
+  let xml = fs.readFileSync(sitemap, 'utf8');
+  const entries = new Set();
+  const linked = new Map();
+
+  const answerDir = path.join(data, 'answers');
+  const articles = fs.readdirSync(answerDir).filter(file => file.endsWith('.json')).sort().map(file => {
+    const slug = path.basename(file, '.json');
+    return { ...JSON.parse(fs.readFileSync(path.join(answerDir, file), 'utf8')), url: hub + slug + '/' };
+  });
+
+  function write(url, title, description, body, article = false) {
+    const file = fileFor(url);
+    const canonical = origin + url;
+    if (entries.has(canonical) || fs.existsSync(file) || xml.includes(`<loc>${canonical}</loc>`)) {
+      throw Error('Existing cost segregation answer URL ' + url);
+    }
+    const crumbs = [{ '@type': 'ListItem', position: 1, name: 'Stratum', item: origin + '/' }];
+    crumbs.push({ '@type': 'ListItem', position: 2, name: 'Cost segregation questions', item: origin + hub });
+    if (article) crumbs.push({ '@type': 'ListItem', position: 3, name: title, item: canonical });
+    const structured = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        { '@type': article ? 'Article' : 'CollectionPage', headline: title, description, url: canonical,
+          datePublished: date, inLanguage: 'en-US',
+          publisher: { '@type': 'Organization', name: 'Stratum Cost Segregation', url: origin + '/' } },
+        { '@type': 'BreadcrumbList', itemListElement: crumbs }
+      ]
+    };
+    const breadcrumb = `<nav aria-label="Breadcrumb"><ol><li>${link('/', 'Stratum')}</li>${article
+      ? `<li>${link(hub, 'Cost segregation questions')}</li><li aria-current="page">${esc(title)}</li>`
+      : '<li aria-current="page">Cost segregation questions</li>'}</ol></nav>`;
+    const markup = `<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)} | Stratum</title><meta name="description" content="${esc(description)}">
+<link rel="canonical" href="${canonical}">
+<meta property="og:url" content="${canonical}"><meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}"><meta property="og:type" content="${article ? 'article' : 'website'}">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/tax-advisor-guides.css">
+<script defer src="/assets/shared-site-navigation.js"></script>
+<script type="application/ld+json">${JSON.stringify(structured).replace(/</g, '\\u003c')}</script>
+</head><body>${nav}<main class="tax-guide">${breadcrumb}<h1>${esc(title)}</h1>${body}</main>${footer}</body></html>`;
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, markup);
+    entries.add(canonical);
+  }
+
+  if (new Set(articles.map(article => slugify(article.question))).size !== articles.length) {
+    throw Error('Duplicate published cost segregation questions');
+  }
+  for (const article of articles) {
+    if (!article.question.endsWith('?') || !article.description || words(article.html) < 2000 ||
+        !article.sources?.length || article.related?.length < 2) {
+      throw Error('Incomplete direct answer at ' + article.url);
+    }
+    if (article.sources.some(source => new URL(source.url).protocol !== 'https:')) {
+      throw Error('Invalid primary source at ' + article.url);
+    }
+    for (const item of article.related) {
+      if (!item.url.startsWith('/') || !fs.existsSync(fileFor(item.url))) {
+        throw Error('Missing Stratum reference ' + item.url + ' from ' + article.url);
+      }
+      const references = linked.get(item.url) || [];
+      references.push({url: article.url, label: article.question});
+      linked.set(item.url, references);
+    }
+    const peers = articles.filter(peer => peer.url !== article.url)
+      .sort((a, b) => Number(b.topic === article.topic) - Number(a.topic === article.topic)).slice(0, 3)
+      .map(peer => ({url: peer.url, label: peer.question}));
+    const headings = [];
+    const answer = article.html.replace(/<h2>(.*?)<\/h2>/gis, (_, text) => {
+      const id = 'question-' + (headings.length + 1);
+      headings.push({id, text});
+      return `<h2 id="${id}">${text}</h2>`;
+    });
+    const contents = '<details><summary>Jump to a follow-up question</summary><ul>' +
+      headings.map(({id, text}) => `<li><a href="#${id}">${text}</a></li>`).join('') +
+      '</ul></details>';
+    write(article.url, article.question, article.description,
+      `<article>${answer.replace('</p>', '</p>' + contents)}</article>
+      <section><h2>Want help reviewing your property file?</h2><p>Bring the property type, the study scope and the records you already have to a discovery call.</p>${book}</section>
+      <section><h2>Which sources support this answer?</h2>${list(article.sources)}</section>
+      <section><h2>What should I read next?</h2>${list([...peers, ...article.related])}</section>`, true);
+  }
+
+  const groups = Map.groupBy(articles, article => article.topic);
+  write(hub, 'Cost Segregation Questions and Answers',
+    'Get direct answers to practical cost segregation questions. Review source records, worked examples and questions to take to your return preparer.',
+    `<p class="tax-guide-lead">Get a direct answer, work through the records and see what to ask your cost segregation provider or return preparer.</p>${book}
+    ${[...groups].map(([topic, pages]) => `<section><h2>${esc(topic)}</h2>${list(pages.map(page => ({url: page.url, label: page.question})))}</section>`).join('')}
+    <section><h2>Where should I start?</h2>${list([
+      {url: '/pricing/', label: 'Study pricing and scope'},
+      {url: '/rental-owner-guide/', label: 'Rental owner guide and tools'},
+      {url: '/resources/', label: 'Stratum resource center'}
+    ])}</section>`);
+
+  for (const url of ['/', '/resources/']) {
+    const items = linked.get(url) || [];
+    items.push({url: hub, label: 'Browse cost segregation questions and answers'});
+    linked.set(url, items);
+  }
+  for (const [url, items] of linked) {
+    const file = fileFor(url);
+    const html = fs.readFileSync(file, 'utf8');
+    const closing = /<\/main>/i.test(html) ? /<\/main>/i : /<footer\b/i;
+    if (!closing.test(html)) throw Error('No insertion point for cost segregation questions at ' + url);
+    const section = `<aside aria-label="Related cost segregation questions" style="max-width:960px;margin:24px auto;padding:16px"><h2>Cost segregation questions and answers</h2>${list(items.slice(0, 6))}</aside>`;
+    fs.writeFileSync(file, html.replace(closing, match => section + match));
+    xml = xml.replace(/<url>\s*<loc>(.*?)<\/loc>([\s\S]*?)<\/url>/g, (entry, loc) => {
+      if (loc !== origin + url) return entry;
+      if (/<lastmod>/.test(entry)) return entry.replace(/<lastmod>(.*?)<\/lastmod>/,
+        (_, prior) => `<lastmod>${prior > date ? prior : date}</lastmod>`);
+      return entry.replace('</url>', `<lastmod>${date}</lastmod></url>`);
+    });
+  }
+  if (!xml.includes('</urlset>')) throw Error('Invalid sitemap for cost segregation questions');
+  fs.writeFileSync(sitemap, xml.replace('</urlset>', [...entries].map(url =>
+    `  <url><loc>${url}</loc><lastmod>${date}</lastmod></url>`).join('\n') + '\n</urlset>'));
+  console.log(`Published ${articles.length} fully written cost segregation answers`);
+};
