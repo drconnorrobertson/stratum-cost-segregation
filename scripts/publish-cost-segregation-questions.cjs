@@ -26,10 +26,21 @@ module.exports = function publishCostSegregationQuestions(output) {
   const entries = new Set();
   const linked = new Map();
 
+  const inventory = ['questions-a.json', 'questions-b.json'].flatMap(file =>
+    JSON.parse(fs.readFileSync(path.join(data, file), 'utf8')));
+  const questionTopics = new Map(inventory.map(({question, topic}) => [question, topic]));
+  if (inventory.length !== 1000 || new Set(inventory.map(item => slugify(item.question))).size !== 1000 ||
+      inventory.some(item => !item.question.endsWith('?') || !item.topic)) {
+    throw Error('Expected 1,000 distinct questions in the editorial inventory');
+  }
+
   const answerDir = path.join(data, 'answers');
   const articles = fs.readdirSync(answerDir).filter(file => file.endsWith('.json')).sort().map(file => {
     const slug = path.basename(file, '.json');
-    return { ...JSON.parse(fs.readFileSync(path.join(answerDir, file), 'utf8')), url: hub + slug + '/' };
+    const answer = JSON.parse(fs.readFileSync(path.join(answerDir, file), 'utf8'));
+    const topic = questionTopics.get(answer.question);
+    if (!topic) throw Error('Published question is missing from the inventory: ' + answer.question);
+    return { ...answer, topic, url: hub + slug + '/' };
   });
 
   function write(url, title, description, body, article = false) {
@@ -87,9 +98,12 @@ module.exports = function publishCostSegregationQuestions(output) {
       references.push({url: article.url, label: article.question});
       linked.set(item.url, references);
     }
-    const peers = articles.filter(peer => peer.url !== article.url)
-      .sort((a, b) => Number(b.topic === article.topic) - Number(a.topic === article.topic)).slice(0, 3)
-      .map(peer => ({url: peer.url, label: peer.question}));
+    const relatedPaths = new Set(article.related.map(item => item.url));
+    const peers = articles.filter(peer => peer.url !== article.url &&
+      (peer.topic === article.topic || peer.related.some(item => relatedPaths.has(item.url))))
+      .map(peer => ({ peer, common: peer.related.filter(item => relatedPaths.has(item.url)).length }))
+      .sort((a, b) => b.common - a.common)
+      .slice(0, 4).map(({peer}) => ({url: peer.url, label: peer.question}));
     const headings = [];
     const answer = article.html.replace(/<h2>(.*?)<\/h2>/gis, (_, text) => {
       const id = 'question-' + (headings.length + 1);
@@ -103,7 +117,7 @@ module.exports = function publishCostSegregationQuestions(output) {
       `<article>${answer.replace('</p>', '</p>' + contents)}</article>
       <section><h2>Want help reviewing your property file?</h2><p>Bring the property type, the study scope and the records you already have to a discovery call.</p>${book}</section>
       <section><h2>Which sources support this answer?</h2>${list(article.sources)}</section>
-      <section><h2>What should I read next?</h2>${list([...peers, ...article.related])}</section>`, true);
+      <section><h2>What should I read next?</h2>${list([...peers, ...article.related, {url: hub, label: 'Browse all published cost segregation answers'}])}</section>`, true);
   }
 
   const groups = Map.groupBy(articles, article => article.topic);
