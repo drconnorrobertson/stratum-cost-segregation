@@ -33,6 +33,14 @@
     {
       "url": "/rental-owner-guide/cpa/owner-preparer-agenda/",
       "label": "Prepare for a conversation with your tax preparer"
+    },
+    {
+      "url": "/cost-segregation-questions/carry-forward-passive-losses-cost-segregated-rental/",
+      "label": "Track suspended passive losses across tax years"
+    },
+    {
+      "url": "/cost-segregation-questions/rental-real-estate-special-allowance-and-depreciation/",
+      "label": "Model the rental real estate special allowance"
     }
   ]
 }
