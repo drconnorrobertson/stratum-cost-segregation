@@ -31,3 +31,4 @@ require("./conversion-owner-consolidation.cjs")(root);
 require("./publish-study-evidence.cjs")(root);
 
 if (!process.argv.includes('--source')) require('./top-city-markets.cjs')(root);
+if (!process.argv.includes('--source')) require('./publish-tax-advisor-guides.cjs')(root);

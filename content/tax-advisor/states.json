@@ -1,0 +1,232 @@
+{
+  "AK": [
+    "Alaska",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/alaska",
+    "Alaska business and tax agencies"
+  ],
+  "AL": [
+    "Alabama",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/alabama",
+    "Alabama business and tax agencies"
+  ],
+  "AR": [
+    "Arkansas",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/arkansas",
+    "Arkansas business and tax agencies"
+  ],
+  "AZ": [
+    "Arizona",
+    "https://azdor.gov/",
+    "Arizona Department of Revenue"
+  ],
+  "CA": [
+    "California",
+    "https://www.ftb.ca.gov/",
+    "California Franchise Tax Board"
+  ],
+  "CO": [
+    "Colorado",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/colorado",
+    "Colorado business and tax agencies"
+  ],
+  "CT": [
+    "Connecticut",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/connecticut",
+    "Connecticut business and tax agencies"
+  ],
+  "DC": [
+    "District of Columbia",
+    "https://otr.cfo.dc.gov/",
+    "DC Office of Tax and Revenue"
+  ],
+  "FL": [
+    "Florida",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/florida",
+    "Florida business and tax agencies"
+  ],
+  "GA": [
+    "Georgia",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/georgia",
+    "Georgia business and tax agencies"
+  ],
+  "HI": [
+    "Hawaii",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/hawaii",
+    "Hawaii business and tax agencies"
+  ],
+  "IA": [
+    "Iowa",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/iowa",
+    "Iowa business and tax agencies"
+  ],
+  "ID": [
+    "Idaho",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/idaho",
+    "Idaho business and tax agencies"
+  ],
+  "IL": [
+    "Illinois",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/illinois",
+    "Illinois business and tax agencies"
+  ],
+  "IN": [
+    "Indiana",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/indiana",
+    "Indiana business and tax agencies"
+  ],
+  "KS": [
+    "Kansas",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/kansas",
+    "Kansas business and tax agencies"
+  ],
+  "KY": [
+    "Kentucky",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/kentucky",
+    "Kentucky business and tax agencies"
+  ],
+  "LA": [
+    "Louisiana",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/louisiana",
+    "Louisiana business and tax agencies"
+  ],
+  "MA": [
+    "Massachusetts",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/massachusetts",
+    "Massachusetts business and tax agencies"
+  ],
+  "MD": [
+    "Maryland",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/maryland",
+    "Maryland business and tax agencies"
+  ],
+  "MI": [
+    "Michigan",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/michigan",
+    "Michigan business and tax agencies"
+  ],
+  "MN": [
+    "Minnesota",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/minnesota",
+    "Minnesota business and tax agencies"
+  ],
+  "MO": [
+    "Missouri",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/missouri",
+    "Missouri business and tax agencies"
+  ],
+  "MS": [
+    "Mississippi",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/mississippi",
+    "Mississippi business and tax agencies"
+  ],
+  "MT": [
+    "Montana",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/montana",
+    "Montana business and tax agencies"
+  ],
+  "NC": [
+    "North Carolina",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/north-carolina",
+    "North Carolina business and tax agencies"
+  ],
+  "ND": [
+    "North Dakota",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/north-dakota",
+    "North Dakota business and tax agencies"
+  ],
+  "NE": [
+    "Nebraska",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/nebraska",
+    "Nebraska business and tax agencies"
+  ],
+  "NH": [
+    "New Hampshire",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/new-hampshire",
+    "New Hampshire business and tax agencies"
+  ],
+  "NJ": [
+    "New Jersey",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/new-jersey",
+    "New Jersey business and tax agencies"
+  ],
+  "NM": [
+    "New Mexico",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/new-mexico",
+    "New Mexico business and tax agencies"
+  ],
+  "NV": [
+    "Nevada",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/nevada",
+    "Nevada business and tax agencies"
+  ],
+  "NY": [
+    "New York",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/new-york",
+    "New York business and tax agencies"
+  ],
+  "OH": [
+    "Ohio",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/ohio",
+    "Ohio business and tax agencies"
+  ],
+  "OK": [
+    "Oklahoma",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/oklahoma",
+    "Oklahoma business and tax agencies"
+  ],
+  "OR": [
+    "Oregon",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/oregon",
+    "Oregon business and tax agencies"
+  ],
+  "PA": [
+    "Pennsylvania",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/pennsylvania",
+    "Pennsylvania business and tax agencies"
+  ],
+  "RI": [
+    "Rhode Island",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/rhode-island",
+    "Rhode Island business and tax agencies"
+  ],
+  "SC": [
+    "South Carolina",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/south-carolina",
+    "South Carolina business and tax agencies"
+  ],
+  "SD": [
+    "South Dakota",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/south-dakota",
+    "South Dakota business and tax agencies"
+  ],
+  "TN": [
+    "Tennessee",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/tennessee",
+    "Tennessee business and tax agencies"
+  ],
+  "TX": [
+    "Texas",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/texas",
+    "Texas business and tax agencies"
+  ],
+  "UT": [
+    "Utah",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/utah",
+    "Utah business and tax agencies"
+  ],
+  "VA": [
+    "Virginia",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/virginia",
+    "Virginia business and tax agencies"
+  ],
+  "WA": [
+    "Washington",
+    "https://dor.wa.gov/",
+    "Washington Department of Revenue"
+  ],
+  "WI": [
+    "Wisconsin",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/wisconsin",
+    "Wisconsin business and tax agencies"
+  ]
+}
