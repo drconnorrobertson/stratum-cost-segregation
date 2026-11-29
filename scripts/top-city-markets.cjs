@@ -192,7 +192,22 @@ module.exports = function buildTopCityMarkets(root) {
       <p>${link(groupUrl, `Browse ${state} cities`)} · ${link(directory, 'Browse all 500 cities')}</p>
       ${related.length ? cityLinks(related) : ''}</aside>`;
       const file = path.join(root, url, 'index.html');
-      if (fs.existsSync(file)) {
+      const editorialFile = path.join(__dirname, '..', 'content', 'city-guides', city.slug + '.html');
+      if (fs.existsSync(editorialFile)) {
+        const article = fs.readFileSync(editorialFile, 'utf8');
+        const paragraphs = [...article.matchAll(/<p>([\s\S]*?)<\/p>/g)];
+        const visibleWords = paragraphs.flatMap(match =>
+          match[1].replace(/<[^>]+>/g, ' ').match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu) || []);
+        if (visibleWords.length < 2000 || !paragraphs.length) {
+          throw new Error('Expanded city guide needs 2,000 words of body prose: ' + url);
+        }
+        const description = `Explore cost segregation in ${area} for rental and commercial property. Review local records, a worked example and questions to discuss with your CPA.`;
+        const call = `<section class="cta-banner"><h2>Discuss your ${escape(city.name)} property</h2>
+          ${link(discovery, 'Book a Cost Seg Discovery Call')}</section>`;
+        page(url, `Cost Segregation in ${area}`, description,
+          [...directoryCrumbs, [state, groupUrl]], article + profile(city) + call + localLinks, area);
+        updated++;
+      } else if (fs.existsSync(file)) {
         const current = fs.readFileSync(file, 'utf8');
         if (!current.includes('</main>') || !current.includes(origin + url)) {
           throw new Error('Existing location has an unexpected canonical or layout: ' + url);
