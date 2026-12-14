@@ -2,7 +2,7 @@
   "key": "stratum",
   "repo": "stratum-cost-segregation",
   "domain": "www.stratumcostsegregation.com",
-  "target": 1005,
+  "target": 1006,
   "route": "report-workbench",
   "title": "Cost Segregation Report Reconciliation Workbench",
   "contexts": [
