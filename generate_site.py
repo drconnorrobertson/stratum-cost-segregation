@@ -9,7 +9,7 @@ from datetime import datetime
 
 SITE_URL = "https://drconnorrobertson.github.io/stratum-cost-segregation"
 SITE_NAME = "Stratum Cost Segregation"
-PHONE = "(412) 255-8888"
+PHONE = "(631) 614-5762"
 EMAIL = "info@stratumcostseg.com"
 YEAR = datetime.now().year
 
@@ -76,7 +76,7 @@ def get_footer(depth=0):
     <div>
       <h4>Contact</h4>
       <ul class="footer-links">
-        <li><a href="tel:+14122558888">{PHONE}</a></li>
+        <li><a href="tel:+16316145762">{PHONE}</a></li>
         <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
         <li><a href="{prefix}free-estimate/index.html">Free Estimate</a></li>
         <li><a href="{prefix}contact/index.html">Contact Us</a></li>

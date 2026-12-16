@@ -541,7 +541,7 @@ FOOTER = """<footer class="footer">
     <div>
       <h4>Contact</h4>
       <ul class="footer-links">
-        <li><a href="tel:+14122558888">(412) 255-8888</a></li>
+        <li><a href="tel:+16316145762">(631) 614-5762</a></li>
         <li><a href="mailto:info@stratumcostseg.com">info@stratumcostseg.com</a></li>
         <li><a href="../../free-estimate/index.html">Free Estimate</a></li>
         <li><a href="../../contact/index.html">Contact Us</a></li>

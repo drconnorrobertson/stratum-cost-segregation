@@ -9,8 +9,8 @@ import json
 import os
 
 BASE_URL = "https://www.stratumcostsegregation.com"
-PHONE = "(412) 255-8888"
-PHONE_HREF = "+14122558888"
+PHONE = "(631) 614-5762"
+PHONE_HREF = "+16316145762"
 EMAIL = "info@stratumcostseg.com"
 AE_BOOKING = (
     "https://www.aetaxadvisors.com/discovery/"
@@ -164,7 +164,7 @@ def _org_nodes():
             "name": "Stratum Cost Segregation",
             "url": BASE_URL,
             "description": "Professional engineering-based cost segregation studies for short-term and long-term rental property investors across all 50 states.",
-            "telephone": "+1-412-255-8888",
+            "telephone": "+1-631-614-5762",
             "email": EMAIL,
             "address": {"@type": "PostalAddress", "addressLocality": "Pittsburgh", "addressRegion": "PA", "addressCountry": "US"},
             "areaServed": {"@type": "Country", "name": "United States"},
@@ -183,7 +183,7 @@ def _org_nodes():
             "name": "Stratum Cost Segregation",
             "url": BASE_URL,
             "description": "Professional engineering-based cost segregation studies for short-term and long-term rental property investors. Maximize depreciation deductions and accelerate tax savings.",
-            "telephone": "+1-412-255-8888",
+            "telephone": "+1-631-614-5762",
             "email": EMAIL,
             "priceRange": "$$$",
             "address": {"@type": "PostalAddress", "addressLocality": "Pittsburgh", "addressRegion": "PA", "addressCountry": "US"},
