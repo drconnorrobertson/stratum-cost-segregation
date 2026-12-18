@@ -480,18 +480,18 @@
   {
     "slug": "cbiz",
     "name": "CBIZ",
-    "source": "https://www.cbiz.com/services/tax/business-tax",
+    "source": "https://www.cbiz.com/services/tax/business-tax/cost-segregation-studies",
     "category": "costseg",
     "segments": [
       "commercial"
     ],
-    "summary": "Lists cost segregation alongside business-tax, incentive and other specialized services.",
+    "summary": "CBIZ says its cost segregation professionals coordinate with engineers and discusses acquired buildings, renovations and new construction.",
     "fit": "Commercial owners considering a study within a larger business-tax relationship",
     "scenario": "Your company has multiple entities and an existing fixed-asset process.",
     "decision": "Request an engagement that names the property, owning entity and responsible study team.",
     "question": "Which entity receives each schedule and who coordinates the implementation?",
     "note": "Keep scope and fees for the study distinct from other tax projects in a bundled business proposal.",
-    "reviewed": "2026-10-13"
+    "reviewed": "2026-12-15"
   },
   {
     "slug": "bracket-partners",
@@ -712,18 +712,18 @@
   {
     "slug": "wipfli",
     "name": "Wipfli",
-    "source": "https://www.wipfli.com/services/tax/credits-and-incentives/cost-segregation-studies",
+    "source": "https://www.wipfli.com/services/tax/credits-and-incentives",
     "category": "costseg",
     "segments": [
       "commercial"
     ],
-    "summary": "Describes engineering-based analysis of building acquisition, construction and renovation costs.",
+    "summary": "Wipfli\u2019s former study page now leads to its broader tax credits and incentives practice. Confirm current study availability and scope with the firm.",
     "fit": "Commercial owners with construction records and prior-year assets",
     "scenario": "You have an older acquisition and a later renovation recorded in the same ledger.",
     "decision": "Separate acquisition and subsequent improvement records before comparing study scopes.",
     "question": "How will the team distinguish the original building from later work?",
     "note": "Agree which costs and dates belong to each analysis and who handles any separately required accounting-method implementation.",
-    "reviewed": "2026-10-13"
+    "reviewed": "2026-12-15"
   },
   {
     "slug": "kidder-mathews",
@@ -821,6 +821,74 @@
     "reviewed": "2026-10-19",
     "segments": [
       "commercial"
+    ]
+  },
+  {
+    "slug": "caliber-cost-segregation",
+    "name": "Caliber Cost Segregation",
+    "source": "https://www.caliberseg.com/pricing",
+    "category": "costseg",
+    "summary": "Caliber offers fixed fees based on property value and lists a signed study and asset classification schedule across its tiers.",
+    "fit": "Buyers comparing property-value tiers with square-foot pricing",
+    "scenario": "The purchase includes a main rental and a detached structure on the same parcel.",
+    "decision": "Compare whether both quotes cover both structures, and price look-back implementation and examination support separately.",
+    "question": "Which buildings and add-ons are included, and which study schedules are delivered separately for each structure?",
+    "reviewed": "2026-12-15",
+    "segments": [
+      "commercial",
+      "small",
+      "str"
+    ]
+  },
+  {
+    "slug": "wecostseg",
+    "name": "WeCostSeg",
+    "source": "https://www.wecostseg.com/pricing/",
+    "category": "costseg",
+    "summary": "WeCostSeg offers an engineer-reviewed Rapid Report and separate Fully Engineered residential and commercial studies. Its pricing page advertises five years of written study defense.",
+    "fit": "Owners comparing tiered report and engineering study options",
+    "scenario": "A recently purchased rental sits near the Rapid Report basis ceiling and has substantial improvements.",
+    "decision": "Check which tier covers both the acquisition and improvements, then compare the evidence and post-delivery support with Stratum.",
+    "question": "Which basis will you apply to the eligibility limit and how will later improvements appear in the schedule?",
+    "reviewed": "2026-12-15",
+    "segments": [
+      "commercial",
+      "small",
+      "str"
+    ]
+  },
+  {
+    "slug": "smartcostseg",
+    "name": "SmartCostSeg",
+    "source": "https://smartcostseg.com/pricing",
+    "category": "costseg",
+    "summary": "SmartCostSeg lists a flat engagement for qualifying acquisitions under $1 million and scoped options for larger acquisitions, renovations, exchanges and new construction.",
+    "fit": "Owners comparing acquisition and separate renovation-invoice analysis",
+    "scenario": "You bought an older rental and have invoices for a separate renovation.",
+    "decision": "Confirm whether the acquisition and renovation need separate analyses, and ask each provider how both are reconciled to your records.",
+    "question": "Will your fee cover both the closing statement and the renovation invoices, and who verifies modeled quantities?",
+    "reviewed": "2026-12-15",
+    "segments": [
+      "commercial",
+      "small",
+      "str"
+    ]
+  },
+  {
+    "slug": "morris-cost-seg-consultants",
+    "name": "Morris Cost Seg Consultants",
+    "source": "https://www.morriscostseg.com/",
+    "category": "costseg",
+    "summary": "Morris advertises engineering-based studies and publishes property-specific services for apartments, manufacturing, medical, self-storage and other buildings.",
+    "fit": "Commercial owners comparing property-specific engineering proposals",
+    "scenario": "A self-storage acquisition includes both drive-up and climate-controlled buildings.",
+    "decision": "Compare how Morris and Stratum will document each building, site improvements and shared systems before comparing the fees.",
+    "question": "Is the fee for the entire site, and does the report separate the building types and shared site work?",
+    "reviewed": "2026-12-15",
+    "segments": [
+      "commercial",
+      "small",
+      "str"
     ]
   }
 ]

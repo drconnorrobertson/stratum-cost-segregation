@@ -1,17 +1,17 @@
 {
   "re-cost-seg": {
-    "price": "Rapid Report from $950; Fully Engineered from $2,320 residential and $2,730 commercial.",
-    "priceSource": "https://www.recostseg.com/services",
-    "priceDate": "2026-10-19",
+    "price": "R.E. Cost Seg lists Rapid Report from $950, Fully Engineered Residential from $2,320, and Fully Engineered Commercial from $2,730. Rapid Report has separate residential unit, size, basis and improvement limits. The higher tier includes a virtual visit and offers an in-person visit for a separate fee.",
+    "priceSource": "https://www.recostseg.com/post/cost-seg-pricing-5k-vs-15k",
+    "priceDate": "2026-12-15",
     "priceQuestion": "Which study product fits the property, and does the written fee include the chosen inspection method?",
     "reviewQuestion": "Look for the actual study product in feedback: a Rapid Report experience should not be assumed to describe the Fully Engineered workflow.",
     "priceLabel": "Rapid from $950; engineered from $2,320 residential / $2,730 commercial.",
     "model": "Rapid uses an owner questionnaire; Fully Engineered adds virtual or in-person inspection."
   },
   "cost-seg-smart": {
-    "price": "Residential starts at $495; standard commercial starts at $995. Property-type and purchase-price bands change the fee.",
+    "price": "Cost Seg Smart lists $495 for single-family rentals, STRs or condos below $300,000 purchase price, $895 for the next band and $995 for eligible standard commercial below $500,000. The provider prices in-person visits separately.",
     "priceSource": "https://costsegsmart.com/pricing/",
-    "priceDate": "2026-10-13",
+    "priceDate": "2026-12-15",
     "priceQuestion": "Which property matrix and price band apply, and which add-ons or custom scoping are required?",
     "reviewQuestion": "Check the property tier and whether feedback discusses the actual technical review, CPA handoff or only ordering speed.",
     "priceLabel": "Residential from $495; standard commercial from $995.",
@@ -92,9 +92,9 @@
     "model": "Maven describes detailed engineering with physical inspection and an in-house engineering and tax team."
   },
   "seneca-cost-segregation": {
-    "price": "The FAQ describes a free proposal and a study fee determined by square footage, property type and complexity; this source does not provide a numeric study fee.",
-    "priceSource": "https://www.senecacostseg.com/help/",
-    "priceDate": "2026-10-19",
+    "price": "Seneca\u2019s study example says fully engineered residential studies start at about $2,000 and commercial studies typically start at $3,500. Its FAQ says property size, type and complexity affect the quote. Ask which inspection and technical support are included.",
+    "priceSource": "https://www.senecacostseg.com/cost-segregation-study-example",
+    "priceDate": "2026-12-15",
     "priceQuestion": "Which current fee and delivery commitment appear in the signed property proposal?",
     "priceLabel": "Property-specific quote; FAQ describes a free proposal.",
     "model": "Seneca describes an engineering-based study, virtual visit, PDF report and fixed-asset schedule."
@@ -106,5 +106,43 @@
     "priceQuestion": "Which stated range applies to my building, and what inspection, revision and support work is included?",
     "priceLabel": "General FAQ range $2,000\u2013$15,000; commercial fees generally from $2,500.",
     "model": "CSSI describes an engineering-based property study and an on-site walkthrough."
+  },
+  "caliber-cost-segregation": {
+    "price": "Caliber lists Essential at $3,995 for property value up to $1.5 million, Professional at $5,995 for its $1.5\u2013$3 million band, and Premier at $7,995 for its $3\u2013$7 million band. Elite and complex engagements are quoted separately. Confirm the tier at a boundary and price add-ons in the written scope.",
+    "priceSource": "https://www.caliberseg.com/pricing",
+    "priceDate": "2026-12-15",
+    "model": "Caliber offers fixed fees based on property value and lists a signed study and asset classification schedule across its tiers.",
+    "reviewQuestion": "Which buildings and add-ons are included, and which study schedules are delivered separately for each structure?"
+  },
+  "wecostseg": {
+    "price": "WeCostSeg lists Rapid Reports from $795 for residential properties under $800,000 of depreciable basis, Fully Engineered Residential from $2,495 and Fully Engineered Commercial from $2,995. Ask about inspection scope and what Form 3115 work is included in the selected tier.",
+    "priceSource": "https://www.wecostseg.com/pricing/",
+    "priceDate": "2026-12-15",
+    "model": "WeCostSeg offers an engineer-reviewed Rapid Report and separate Fully Engineered residential and commercial studies. Its pricing page advertises five years of written study defense.",
+    "reviewQuestion": "Which basis will you apply to the eligibility limit and how will later improvements appear in the schedule?"
+  },
+  "smartcostseg": {
+    "price": "SmartCostSeg describes a single fee for qualifying purchases below $1 million and custom pricing for extended scopes. Its current page says the fee is provided with the study before payment. The dollar ranges shown on its sample-study sliders are estimated tax savings.",
+    "priceSource": "https://smartcostseg.com/pricing",
+    "priceDate": "2026-12-15",
+    "model": "SmartCostSeg lists a flat engagement for qualifying acquisitions under $1 million and scoped options for larger acquisitions, renovations, exchanges and new construction.",
+    "reviewQuestion": "Will your fee cover both the closing statement and the renovation invoices, and who verifies modeled quantities?"
+  },
+  "morris-cost-seg-consultants": {
+    "price": "Morris provides an estimate request form. The reviewed materials did not establish a numeric study fee. Ask for the written study fee alongside the preliminary benefit estimate and confirm inspection travel and delivery.",
+    "priceSource": "https://www.morriscostseg.com/wp-content/uploads/2026/01/NEW-Morris-Cost-Seg-Consultants-Estimate-Request-Form.pdf",
+    "priceDate": "2026-12-15",
+    "model": "Morris advertises engineering-based studies and publishes property-specific services for apartments, manufacturing, medical, self-storage and other buildings.",
+    "reviewQuestion": "Is the fee for the entire site, and does the report separate the building types and shared site work?"
+  },
+  "basis-cost-segregation": {
+    "price": "Basis lists a $1,795 base price per qualifying residential property and shows a temporary $1,295 offer. The base price includes engineer review and three years of limited report support. Confirm separately scoped renovations and filing work.",
+    "priceSource": "https://basiscostseg.com/pricing",
+    "priceDate": "2026-12-15"
+  },
+  "costsegregation-com": {
+    "price": "KBKG shows a $495 residential software example at $750,000 of tax basis and a $1,295 commercial example at $1 million. The program is limited to qualifying building basis up to $1.5 million excluding land. These are software examples, and professional study fees are quoted separately.",
+    "priceSource": "https://www.kbkg.com/residential-costsegregator",
+    "priceDate": "2026-12-15"
   }
 }

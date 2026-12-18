@@ -1,0 +1,95 @@
+{
+  "reviewed": "2026-12-15",
+  "providers": {
+    "bdo": {
+      "name": "BDO USA",
+      "source": "https://www.bdo.com/cost-segregation-calculator",
+      "offer": "BDO publishes a calculator for estimating potential benefits and connects owners with its cost segregation team.",
+      "decision": "If you already have a BDO estimate, request a separate study proposal with the buildings included, evidence collection and final asset schedules. For a standalone study with your existing CPA, compare that written scope with Stratum.",
+      "question": "Which assumptions in the calculator will the study team replace with actual records, and what schedules will reach my CPA?"
+    },
+    "cherry-bekaert": {
+      "name": "Cherry Bekaert",
+      "source": "https://www.cbh.com/services/tax/tax-credits-incentives-advisory/cost-segregation-services/",
+      "offer": "Cherry Bekaert describes a feasibility review, site inspection, asset classification and a final report. Its process also describes Form 3115 preparation for applicable look-back studies.",
+      "decision": "Compare Cherry Bekaert when site inspection and look-back implementation matter. For a study your existing CPA will implement, compare the study line item with Stratum and ask both providers to itemize filing work.",
+      "question": "Does this quote include Form 3115 preparation, delivery to my CPA, or filing responsibilities, and who handles each step?"
+    },
+    "wipfli": {
+      "name": "Wipfli",
+      "source": "https://www.wipfli.com/services/tax/credits-and-incentives",
+      "offer": "Wipfli’s former study page now leads to its broader tax credits and incentives practice. Confirm current study availability and scope with the firm.",
+      "decision": "If you use Wipfli for other tax work, ask whether it can scope this study within that relationship. For a separate bid, give Stratum and any other provider the same building list and documentation.",
+      "question": "Who would prepare the study, who would review it, and is it available under a standalone engagement?"
+    },
+    "cliftonlarsonallen": {
+      "name": "CliftonLarsonAllen (CLA)",
+      "source": "https://www.claconnect.com/en/services/tax/cost-segregation-studies",
+      "offer": "CLA describes a combined tax and engineering approach for purchases, construction and renovations, including work for prior-year projects.",
+      "decision": "If you have several renovation periods, compare how CLA and a standalone study provider will reconcile each cost pool to your fixed-asset ledger. Decide which team owns follow-up with your preparer.",
+      "question": "Will the report reconcile the acquisition and later improvements separately, with schedules my CPA can tie to each placed-in-service period?"
+    },
+    "kbkg": {
+      "name": "KBKG",
+      "source": "https://www.kbkg.com/residential-costsegregator",
+      "offer": "KBKG’s self-guided CostSegregation.com shows a $495 residential example at $750,000 of tax basis and a $1,295 commercial example at $1 million. Its published eligibility cap is $1.5 million of building basis excluding land. Larger properties are directed to professional services for a quote.",
+      "decision": "If your property fits the software, compare how the data is gathered, who checks your entries, and what support comes with the report. If you have multiple cost periods or incomplete records, request a scoped professional proposal before comparing fees.",
+      "question": "Am I buying CostSegregation.com or a professional study, and how will that offering verify improvements and reconcile my building basis?"
+    },
+    "cbiz": {
+      "name": "CBIZ",
+      "source": "https://www.cbiz.com/services/tax/business-tax/cost-segregation-studies",
+      "offer": "CBIZ says its cost segregation professionals coordinate with engineers and discusses acquired buildings, renovations and new construction.",
+      "decision": "For recurring acquisitions, compare whether CBIZ or a standalone provider can deliver consistent schedules across the portfolio. Ask for a sample schedule and price each property from the same building list.",
+      "question": "Can the proposed format reconcile each building to its own ledger and give our internal tax team a consistent schedule across acquisitions?"
+    },
+    "re-cost-seg": {
+      "name": "R.E. Cost Seg",
+      "source": "https://www.recostseg.com/post/cost-seg-pricing-5k-vs-15k",
+      "offer": "R.E. Cost Seg publishes a $950 Rapid Report for eligible residential properties and Fully Engineered starting prices of $2,320 residential and $2,730 commercial. Its pricing guide describes different evidence and delivery workflows for the two products.",
+      "decision": "Confirm Rapid Report eligibility first. If you need a scoped study, compare the Fully Engineered proposal and Stratum’s quote on evidence, timing and the written support clause.",
+      "question": "Which product covers this property, what site review is included, and who handles technical questions after delivery?"
+    },
+    "cssi": {
+      "name": "CSSI",
+      "source": "https://getcostsegregation.com/",
+      "offer": "CSSI describes a site survey with travel included and delivery of supporting documentation to the owner’s tax professional.",
+      "decision": "Compare the total study fee and how each provider will document hard-to-access spaces, tenant improvements and missing records.",
+      "question": "Which spaces will be surveyed and does the written quote include every building and related travel?"
+    },
+    "caliber-cost-segregation": {
+      "name": "Caliber Cost Segregation",
+      "source": "https://www.caliberseg.com/pricing",
+      "offer": "Caliber offers fixed fees based on property value and lists a signed study and asset classification schedule across its tiers.",
+      "decision": "Compare whether both quotes cover both structures, and price look-back implementation and examination support separately.",
+      "question": "Which buildings and add-ons are included, and which study schedules are delivered separately for each structure?"
+    },
+    "wecostseg": {
+      "name": "WeCostSeg",
+      "source": "https://www.wecostseg.com/pricing/",
+      "offer": "WeCostSeg offers an engineer-reviewed Rapid Report and separate Fully Engineered residential and commercial studies. Its pricing page advertises five years of written study defense.",
+      "decision": "Check which tier covers both the acquisition and improvements, then compare the evidence and post-delivery support with Stratum.",
+      "question": "Which basis will you apply to the eligibility limit and how will later improvements appear in the schedule?"
+    },
+    "smartcostseg": {
+      "name": "SmartCostSeg",
+      "source": "https://smartcostseg.com/pricing",
+      "offer": "SmartCostSeg lists a flat engagement for qualifying acquisitions under $1 million and scoped options for larger acquisitions, renovations, exchanges and new construction.",
+      "decision": "Confirm whether the acquisition and renovation need separate analyses, and ask each provider how both are reconciled to your records.",
+      "question": "Will your fee cover both the closing statement and the renovation invoices, and who verifies modeled quantities?"
+    },
+    "morris-cost-seg-consultants": {
+      "name": "Morris Cost Seg Consultants",
+      "source": "https://www.morriscostseg.com/",
+      "offer": "Morris advertises engineering-based studies and publishes property-specific services for apartments, manufacturing, medical, self-storage and other buildings.",
+      "decision": "Compare how Morris and Stratum will document each building, site improvements and shared systems before comparing the fees.",
+      "question": "Is the fee for the entire site, and does the report separate the building types and shared site work?"
+    }
+  },
+  "specialists": [
+    "caliber-cost-segregation",
+    "wecostseg",
+    "smartcostseg",
+    "morris-cost-seg-consultants"
+  ]
+}
