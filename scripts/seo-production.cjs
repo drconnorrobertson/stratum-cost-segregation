@@ -33,3 +33,6 @@ require("./publish-study-evidence.cjs")(root);
 if (!process.argv.includes('--source')) require('./top-city-markets.cjs')(root);
 if (!process.argv.includes('--source')) require('./publish-tax-advisor-guides.cjs')(root);
 if (!process.argv.includes('--source')) require('./publish-cost-segregation-questions.cjs')(root);
+
+// Verify the generated quote tool after every publishing pass, using the output served by Vercel.
+require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-quote-brief.cjs'),root], {cwd:repo,stdio:'inherit'});

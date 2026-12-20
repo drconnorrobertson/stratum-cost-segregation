@@ -1,6 +1,7 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const root=path.resolve(__dirname,'..'),html=fs.readFileSync(path.join(root,'blog/cost-segregation-study-cost-pricing/index.html'),'utf8');
+const root=process.argv[2]?path.resolve(process.argv[2]):path.resolve(__dirname,'..');
+const html=fs.readFileSync(path.join(root,'blog/cost-segregation-study-cost-pricing/index.html'),'utf8');
 const script=html.match(/<script id="quote-brief-script">([\s\S]*?)<\/script>/)[1];
 let handler;const elements={'quote-brief-form':{addEventListener:(event,fn)=>{assert.equal(event,'submit');handler=fn;}},'quote-brief-output':{},'quote-brief-status':{}};
 const ctx={window:{},document:{getElementById:id=>elements[id]},FormData:class{constructor(){return [['count','2'],['project','acquisition'],['area','on']][Symbol.iterator]();}}};
