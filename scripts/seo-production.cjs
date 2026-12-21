@@ -34,6 +34,7 @@ if (!process.argv.includes('--source')) require('./top-city-markets.cjs')(root);
 if (!process.argv.includes('--source')) require('./publish-tax-advisor-guides.cjs')(root);
 if (!process.argv.includes('--source')) require('./publish-cost-segregation-questions.cjs')(root);
 
+if (!process.argv.includes('--source')) require('./publish-reviewed-buyer.cjs')(root);
 if (!process.argv.includes('--source')) require('./apply-reviewed-lastmod.cjs')(root);
 
 // Verify the generated quote tool after every publishing pass, using the output served by Vercel.
