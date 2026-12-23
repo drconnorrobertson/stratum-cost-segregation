@@ -39,3 +39,5 @@ if (!process.argv.includes('--source')) require('./apply-reviewed-lastmod.cjs')(
 
 // Verify the generated quote tool after every publishing pass, using the output served by Vercel.
 require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-quote-brief.cjs'),root], {cwd:repo,stdio:'inherit'});
+
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync('python3', ['scripts/auto-internal-links.py', root, 'www.stratumcostsegregation.com'], {cwd:repo,stdio:'inherit'});
