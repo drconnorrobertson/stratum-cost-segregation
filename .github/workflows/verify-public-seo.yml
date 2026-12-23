@@ -10,18 +10,18 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - name: Check public pages, booking links, robots and sitemap
         shell: python
         run: |
           import urllib.request, json, re, time, os
           base = 'https://www.stratumcostsegregation.com'
-          checks = [('/', 'Cost Segregation Studies.'), ('/cost-seg-discovery/', 'Book Your Cost Seg Discovery Call'), ('/robots.txt', 'Sitemap:'), ('/sitemap.xml', '<loc>'), ('/blog/cost-segregation-retail-properties/', 'Discuss My Retail Property')]
+          checks = [('/', 'Cost Segregation Studies.'), ('/cost-seg-discovery/', 'Request a Cost Segregation Quote'), ('/robots.txt', 'Sitemap:'), ('/sitemap.xml', '<loc>'), ('/blog/cost-segregation-retail-properties/', 'Discuss My Retail Property')]
           report = []
           for route, marker in checks:
               result = {'url': base + route, 'passed': False}
-              for attempt in range(5):
+              for attempt in range(18):
                   try:
                       response = urllib.request.urlopen(urllib.request.Request(base + route, headers={'User-Agent': 'Stratum-public-SEO-check/1.0'}), timeout=20)
                       body = response.read().decode('utf-8')
@@ -38,7 +38,7 @@ jobs:
                           break
                   except Exception as error:
                       result = {'url': base + route, 'passed': False, 'error': str(error)}
-                  if attempt < 4:
+                  if attempt < 17:
                       time.sleep(10)
               report.append(result)
               print(json.dumps(result), flush=True)

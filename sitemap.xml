@@ -280,7 +280,7 @@
   </url>
   <url>
     <loc>https://www.stratumcostsegregation.com/blog/cost-segregation-study-cost-pricing/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://www.stratumcostsegregation.com/blog/cost-segregation-triple-net-nnn-properties/</loc>
@@ -970,10 +970,7 @@
     <loc>https://www.stratumcostsegregation.com/faq/</loc>
     <lastmod>2026-10-09</lastmod>
   </url>
-  <url>
-    <loc>https://www.stratumcostsegregation.com/free-estimate/</loc>
-    <lastmod>2026-10-09</lastmod>
-  </url>
+  <url><loc>https://www.stratumcostsegregation.com/free-estimate/</loc><lastmod>2026-12-20</lastmod></url>
   <url>
     <loc>https://www.stratumcostsegregation.com/how-it-works/</loc>
     <lastmod>2026-10-09</lastmod>
@@ -3077,5 +3074,33 @@
   <url>
     <loc>https://www.stratumcostsegregation.com/blog/cost-segregation-unit-renovation-sampling/</loc>
     <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.stratumcostsegregation.com/blog/cost-segregation-acquisition-photo-record/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.stratumcostsegregation.com/blog/cost-segregation-unit-quantity-takeoff/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://www.stratumcostsegregation.com/blog/cost-segregation-acquisition-appraisal-scope/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://www.stratumcostsegregation.com/blog/cost-segregation-shared-parking-site-plan/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.stratumcostsegregation.com/blog/cost-segregation-asset-identifiers/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.stratumcostsegregation.com/blog/cost-segregation-contractor-payment-applications/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.stratumcostsegregation.com/blog/cost-segregation-change-order-register/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
