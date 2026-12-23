@@ -41,3 +41,6 @@ if (!process.argv.includes('--source')) require('./apply-reviewed-lastmod.cjs')(
 require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-quote-brief.cjs'),root], {cwd:repo,stdio:'inherit'});
 
 if (!process.argv.includes('--source')) require('node:child_process').execFileSync('python3', ['scripts/auto-internal-links.py', root, 'www.stratumcostsegregation.com'], {cwd:repo,stdio:'inherit'});
+
+// Install the shared Meta base pixel after all public pages have been generated.
+if (!process.argv.includes('--source')) require('./install-meta-pixel.cjs')(root);
