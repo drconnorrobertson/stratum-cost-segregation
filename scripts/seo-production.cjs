@@ -44,3 +44,6 @@ if (!process.argv.includes('--source')) require('node:child_process').execFileSy
 
 // Install the shared Meta base pixel after all public pages have been generated.
 if (!process.argv.includes('--source')) require('./install-meta-pixel.cjs')(root);
+
+// Check the allocation tool in the final generated page after all publishing passes.
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-basis-bridge.cjs'),root], {cwd:repo,stdio:'inherit'});
