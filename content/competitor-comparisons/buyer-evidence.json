@@ -114,13 +114,6 @@
     "model": "Caliber offers fixed fees based on property value and lists a signed study and asset classification schedule across its tiers.",
     "reviewQuestion": "Which buildings and add-ons are included, and which study schedules are delivered separately for each structure?"
   },
-  "wecostseg": {
-    "price": "WeCostSeg lists Rapid Reports from $795 for residential properties under $800,000 of depreciable basis, Fully Engineered Residential from $2,495 and Fully Engineered Commercial from $2,995. Ask about inspection scope and what Form 3115 work is included in the selected tier.",
-    "priceSource": "https://www.wecostseg.com/pricing/",
-    "priceDate": "2026-12-15",
-    "model": "WeCostSeg offers an engineer-reviewed Rapid Report and separate Fully Engineered residential and commercial studies. Its pricing page advertises five years of written study defense.",
-    "reviewQuestion": "Which basis will you apply to the eligibility limit and how will later improvements appear in the schedule?"
-  },
   "smartcostseg": {
     "price": "SmartCostSeg describes a single fee for qualifying purchases below $1 million and custom pricing for extended scopes. Its current page says the fee is provided with the study before payment. The dollar ranges shown on its sample-study sliders are estimated tax savings.",
     "priceSource": "https://smartcostseg.com/pricing",

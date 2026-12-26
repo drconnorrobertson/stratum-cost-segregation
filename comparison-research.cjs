@@ -39,8 +39,7 @@ function reviewedOn(slug) {
 }
 
 const specialistAlternatives = {
-  'caliber-cost-segregation': ['re-cost-seg', 'wecostseg', 'cost-seg-smart', 'maven-cost-segregation'],
-  wecostseg: ['re-cost-seg', 'basis-cost-segregation', 'maven-cost-segregation', 'cost-seg-smart'],
+  'caliber-cost-segregation': ['re-cost-seg', 'basis-cost-segregation', 'cost-seg-smart', 'maven-cost-segregation'],
   smartcostseg: ['cost-seg-smart', 're-cost-seg', 'basis-cost-segregation', 'morris-cost-seg-consultants'],
   'morris-cost-seg-consultants': ['cssi', 'madison-specs', 'maven-cost-segregation', 'caliber-cost-segregation']
 };

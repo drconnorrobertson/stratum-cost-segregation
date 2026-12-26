@@ -33,3 +33,20 @@ require("./publish-study-evidence.cjs")(root);
 if (!process.argv.includes('--source')) require('./top-city-markets.cjs')(root);
 if (!process.argv.includes('--source')) require('./publish-tax-advisor-guides.cjs')(root);
 if (!process.argv.includes('--source')) require('./publish-cost-segregation-questions.cjs')(root);
+
+if (!process.argv.includes('--source')) require('./publish-reviewed-buyer.cjs')(root);
+if (!process.argv.includes('--source')) require('./apply-reviewed-lastmod.cjs')(root);
+
+// Verify the generated quote tool after every publishing pass, using the output served by Vercel.
+require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-quote-brief.cjs'),root], {cwd:repo,stdio:'inherit'});
+
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync('python3', ['scripts/auto-internal-links.py', root, 'www.stratumcostsegregation.com'], {cwd:repo,stdio:'inherit'});
+
+// Install the shared Meta base pixel after all public pages have been generated.
+if (!process.argv.includes('--source')) require('./install-meta-pixel.cjs')(root);
+
+// Check the allocation tool in the final generated page after all publishing passes.
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-basis-bridge.cjs'),root], {cwd:repo,stdio:'inherit'});
+
+// Verify fee arithmetic in the final generated guide.
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-fee-calculator.cjs'),root], {cwd:repo,stdio:'inherit'});

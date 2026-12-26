@@ -64,13 +64,6 @@
       "decision": "Compare whether both quotes cover both structures, and price look-back implementation and examination support separately.",
       "question": "Which buildings and add-ons are included, and which study schedules are delivered separately for each structure?"
     },
-    "wecostseg": {
-      "name": "WeCostSeg",
-      "source": "https://www.wecostseg.com/pricing/",
-      "offer": "WeCostSeg offers an engineer-reviewed Rapid Report and separate Fully Engineered residential and commercial studies. Its pricing page advertises five years of written study defense.",
-      "decision": "Check which tier covers both the acquisition and improvements, then compare the evidence and post-delivery support with Stratum.",
-      "question": "Which basis will you apply to the eligibility limit and how will later improvements appear in the schedule?"
-    },
     "smartcostseg": {
       "name": "SmartCostSeg",
       "source": "https://smartcostseg.com/pricing",
@@ -88,7 +81,6 @@
   },
   "specialists": [
     "caliber-cost-segregation",
-    "wecostseg",
     "smartcostseg",
     "morris-cost-seg-consultants"
   ]

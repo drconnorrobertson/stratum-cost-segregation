@@ -841,23 +841,6 @@
     ]
   },
   {
-    "slug": "wecostseg",
-    "name": "WeCostSeg",
-    "source": "https://www.wecostseg.com/pricing/",
-    "category": "costseg",
-    "summary": "WeCostSeg offers an engineer-reviewed Rapid Report and separate Fully Engineered residential and commercial studies. Its pricing page advertises five years of written study defense.",
-    "fit": "Owners comparing tiered report and engineering study options",
-    "scenario": "A recently purchased rental sits near the Rapid Report basis ceiling and has substantial improvements.",
-    "decision": "Check which tier covers both the acquisition and improvements, then compare the evidence and post-delivery support with Stratum.",
-    "question": "Which basis will you apply to the eligibility limit and how will later improvements appear in the schedule?",
-    "reviewed": "2026-12-15",
-    "segments": [
-      "commercial",
-      "small",
-      "str"
-    ]
-  },
-  {
     "slug": "smartcostseg",
     "name": "SmartCostSeg",
     "source": "https://smartcostseg.com/pricing",
