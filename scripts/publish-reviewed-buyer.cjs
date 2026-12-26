@@ -5,7 +5,8 @@ module.exports=function publishReviewedBuyer(output){
  for (const [rel,marker] of [
  ['resources/buyers/cost-segregation-engagement-exclusions/index.html','id="dependency-checkpoints"'],
  ['resources/buyers/engineering-study-versus-desktop-analysis/index.html','id="inspection-evidence-comparison"'],
- ['resources/buyers/what-audit-support-actually-includes/index.html','id="support-scope-checkpoints"']
+ ['resources/buyers/what-audit-support-actually-includes/index.html','id="support-scope-checkpoints"'],
+ ['resources/buyers/fixed-fee-versus-percentage-fee/index.html','id="fee-model-calculator"']
  ]) {
  const source=fs.readFileSync(path.join(__dirname,'..',rel),'utf8');
  const target=path.join(output,rel),current=fs.readFileSync(target,'utf8');

@@ -47,3 +47,6 @@ if (!process.argv.includes('--source')) require('./install-meta-pixel.cjs')(root
 
 // Check the allocation tool in the final generated page after all publishing passes.
 if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-basis-bridge.cjs'),root], {cwd:repo,stdio:'inherit'});
+
+// Verify fee arithmetic in the final generated guide.
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-fee-calculator.cjs'),root], {cwd:repo,stdio:'inherit'});
