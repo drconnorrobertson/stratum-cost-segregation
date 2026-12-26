@@ -15,7 +15,14 @@ for (const proposal of document.querySelectorAll('[data-proposal]')) {
       output.textContent = 'Enter quoted fees to see a subtotal.';
       return;
     }
-    const total = quoted.reduce((sum, input) => sum + input.valueAsNumber, 0);
+    const cents = quoted.map(input => Math.round(input.valueAsNumber * 100));
+    const totalCents = cents.reduce((sum, value) => sum + value, 0);
+    if (quoted.some(input => !Number.isFinite(input.valueAsNumber) || input.valueAsNumber < 0) ||
+        cents.some(value => !Number.isSafeInteger(value)) || !Number.isSafeInteger(totalCents)) {
+      output.textContent = 'Entered fees exceed the supported calculation range. Confirm the amounts before comparing proposals.';
+      return;
+    }
+    const total = totalCents / 100;
     output.textContent = usd.format(total) +
       (unknown.checked || quoted.length < amounts.length ? ' known subtotal. Confirm any unpriced work.' : ' total for entered fees.');
   };
