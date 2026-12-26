@@ -32,7 +32,7 @@
     "kbkg": {
       "name": "KBKG",
       "source": "https://www.kbkg.com/residential-costsegregator",
-      "offer": "KBKG’s self-guided CostSegregation.com shows a $495 residential example at $750,000 of tax basis and a $1,295 commercial example at $1 million. Its published eligibility cap is $1.5 million of building basis excluding land. Larger properties are directed to professional services for a quote.",
+      "offer": "KBKG’s self-guided CostSegregation.com shows a $495 residential example at $500,000 of tax basis and a $1,295 commercial example at $1 million. Its published eligibility cap is $1.5 million of building basis excluding land. Larger properties are directed to professional services for a quote.",
       "decision": "If your property fits the software, compare how the data is gathered, who checks your entries, and what support comes with the report. If you have multiple cost periods or incomplete records, request a scoped professional proposal before comparing fees.",
       "question": "Am I buying CostSegregation.com or a professional study, and how will that offering verify improvements and reconcile my building basis?"
     },

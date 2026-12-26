@@ -9,9 +9,9 @@
     "model": "Rapid uses an owner questionnaire; Fully Engineered adds virtual or in-person inspection."
   },
   "cost-seg-smart": {
-    "price": "Cost Seg Smart lists $495 for single-family rentals, STRs or condos below $300,000 purchase price, $895 for the next band and $995 for eligible standard commercial below $500,000. The provider prices in-person visits separately.",
+    "price": "Cost Seg Smart publishes a starting fee of $495. Its examples show $895 for a $695,000 furnished rental and $3,495 for a $3.2 million apartment building. Ask for the fee for your address and confirm any charge for an on-site visit.",
     "priceSource": "https://costsegsmart.com/pricing/",
-    "priceDate": "2026-12-15",
+    "priceDate": "2026-12-26",
     "priceQuestion": "Which property matrix and price band apply, and which add-ons or custom scoping are required?",
     "reviewQuestion": "Check the property tier and whether feedback discusses the actual technical review, CPA handoff or only ordering speed.",
     "priceLabel": "Residential from $495; standard commercial from $995.",
@@ -134,8 +134,8 @@
     "priceDate": "2026-12-15"
   },
   "costsegregation-com": {
-    "price": "KBKG shows a $495 residential software example at $750,000 of tax basis and a $1,295 commercial example at $1 million. The program is limited to qualifying building basis up to $1.5 million excluding land. These are software examples, and professional study fees are quoted separately.",
+    "price": "KBKG shows a $495 residential software example at $500,000 of tax basis and a $1,295 commercial example at $1 million. The program is limited to qualifying building basis up to $1.5 million excluding land. These are software examples, and professional study fees are quoted separately.",
     "priceSource": "https://www.kbkg.com/residential-costsegregator",
-    "priceDate": "2026-12-15"
+    "priceDate": "2026-12-26"
   }
 }
