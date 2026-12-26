@@ -8,5 +8,15 @@ for(const f of files){const h=fs.readFileSync(f,'utf8'),route='/'+path.relative(
  for(const m of h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g))JSON.parse(m[1]);
 }
 for(const p of providers){const h=fs.readFileSync(path.join(root,'compare',p.slug+'-vs-stratum/index.html'),'utf8');assert(h.includes('id="pricing"'));assert(h.includes('id="reviews"'));assert(h.includes('not a customer rating'));if(evidence[p.slug]){assert(h.includes(evidence[p.slug].priceSource));assert(h.includes(evidence[p.slug].priceDate));}}
+for(const provider of providers){
+ const slug=provider.slug,pricingRoute='/compare/'+slug+'-pricing/';
+ const pricing=fs.readFileSync(path.join(root,pricingRoute,'index.html'),'utf8');
+ assert(pricing.includes('/compare/'+slug+'-alternatives/'),pricingRoute+' missing alternatives link');
+ assert(pricing.includes('/compare/'+slug+'-vs-stratum/'),pricingRoute+' missing direct comparison link');
+ for(const suffix of ['-alternatives','-vs-stratum']){
+  const route='/compare/'+slug+suffix+'/';
+  assert(fs.readFileSync(path.join(root,route,'index.html'),'utf8').includes(pricingRoute),route+' missing pricing link');
+ }
+}
 for(const pair of pairs){const route='/compare/'+pair.a+'-vs-'+pair.b+'/';assert(fs.existsSync(path.join(root,route,'index.html')));for(const slug of [pair.a,pair.b])for(const suffix of ['-alternatives','-vs-stratum'])assert(fs.readFileSync(path.join(root,'compare',slug+suffix,'index.html'),'utf8').includes(route));}
 console.log(JSON.stringify({comparisonPages:files.length,providerEntries:providers.length,headToHeads:pairs.length,pricingResearchSources:Object.keys(evidence).length,uniqueTitles:true,canonicals:true,internalLinksAndAnchors:true,reciprocalPairLinks:true,reviewDisclosures:true}));
