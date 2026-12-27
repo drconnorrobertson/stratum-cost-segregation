@@ -50,3 +50,6 @@ if (!process.argv.includes('--source')) require('node:child_process').execFileSy
 
 // Verify fee arithmetic in the final generated guide.
 if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-fee-calculator.cjs'),root], {cwd:repo,stdio:'inherit'});
+
+// Keep the published estimator consistent with the latest inputs.
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-portfolio-state.cjs'),path.join(root,'blog/cost-segregation-study-cost-pricing/index.html')], {cwd:repo,stdio:'inherit'});

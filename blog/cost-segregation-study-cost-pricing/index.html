@@ -38,7 +38,14 @@
   const result = document.getElementById('portfolio-fee-result');
   const breakdown = document.getElementById('portfolio-fee-breakdown');
   const money = new Intl.NumberFormat('en-US', {style:'currency',currency:'USD'});
+  let revision = 0;
+  form.addEventListener('input', () => {
+    revision++;
+    breakdown.replaceChildren();
+    result.textContent = 'Property sizes changed. Calculate again to update the portfolio fee.';
+  });
   form.addEventListener('submit', async event => {
+    const currentRevision = ++revision;
     event.preventDefault();
     const sizes = form.elements.sizes.value.split(/\n/).map(value => value.trim()).filter(Boolean).map(Number);
     breakdown.replaceChildren();
@@ -46,10 +53,12 @@
       result.textContent = 'Enter 1–100 positive square-footage values, one per line, without commas.';
       return;
     }
+    result.textContent = 'Calculating portfolio fee...';
     try {
       const response = await fetch('/assets/study-pricing-policy.json');
       if (!response.ok) throw new Error('Pricing unavailable');
       const policy = await response.json();
+      if (currentRevision !== revision) return;
       const fees = sizes.map(size => Math.max(policy.minimumPerProperty, size * policy.perSquareFoot));
       if (fees.some(fee => !Number.isFinite(fee))) throw new Error('Invalid pricing');
       fees.forEach((fee, index) => {
@@ -59,6 +68,7 @@
       });
       result.textContent = 'Estimated portfolio study fee: ' + money.format(fees.reduce((sum, fee) => sum + fee, 0)) + ' across ' + sizes.length + ' properties.';
     } catch {
+      if (currentRevision !== revision) return;
       result.textContent = 'Pricing is temporarily unavailable. Review the published pricing schedule or request a quote.';
     }
   });
