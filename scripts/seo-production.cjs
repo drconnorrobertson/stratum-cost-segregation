@@ -53,3 +53,6 @@ if (!process.argv.includes('--source')) require('node:child_process').execFileSy
 
 // Keep the published estimator consistent with the latest inputs.
 if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-portfolio-state.cjs'),path.join(root,'blog/cost-segregation-study-cost-pricing/index.html')], {cwd:repo,stdio:'inherit'});
+
+// Reject unsupported numeric results in the deployed fee-benefit worksheet.
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-benefit-limits.cjs'),path.join(root,'assets/owner-growth.js')], {cwd:repo,stdio:'inherit'});

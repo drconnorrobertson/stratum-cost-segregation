@@ -4,7 +4,10 @@
  function calculate(sq,incremental,rate,usable,implementation){
   if(![sq,incremental,rate,usable,implementation].every(Number.isFinite)||sq<=0||incremental<0||rate<0||rate>100||usable<0||usable>100||implementation<0)throw Error('Enter valid nonnegative amounts, positive square footage, and percentages from 0 to 100.');
   const studyFee=fee(sq),usableDeduction=incremental*usable/100,taxReduction=usableDeduction*rate/100,cost=studyFee+implementation;
-  return {squareFeet:sq,incremental,rate,usable,implementation,studyFee,usableDeduction,taxReduction,totalCost:cost,net:taxReduction-cost,breakEvenDeduction:rate>0&&usable>0?cost/(rate/100)/(usable/100):null};
+  const result={squareFeet:sq,incremental,rate,usable,implementation,studyFee,usableDeduction,taxReduction,totalCost:cost,net:taxReduction-cost,breakEvenDeduction:rate>0&&usable>0?cost/(rate/100)/(usable/100):null};
+  const amounts=[sq,incremental,implementation,studyFee,usableDeduction,taxReduction,cost,result.net,result.breakEvenDeduction].filter(value=>value!==null);
+  if(amounts.some(value=>!Number.isFinite(value)||Math.abs(value)>Number.MAX_SAFE_INTEGER/100))throw Error('Entered amounts or calculated results exceed the supported calculation range. No comparison calculated.');
+  return result;
  }
  function groupProperty(p){
   if(!p.label||!Number.isFinite(p.sq)||p.sq<=0)throw Error('Every included property needs a label and positive square footage.');
