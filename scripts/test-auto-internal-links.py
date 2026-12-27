@@ -47,5 +47,18 @@ class InternalLinkTest(unittest.TestCase):
             self.assertNotIn('auto-related:start', excluded.read_text())
             self.assertNotIn('href="/private/"', home.read_text() + old.read_text() + new.read_text())
 
+            # Similar titles should not crowd the decision tool out of the related block.
+            question = page('/cost-segregation-questions/compare-study-fees/', 'Compare owner decisions')
+            for n in range(7):
+                page(f'/compare-owner-decisions-{n}/', f'Compare owner decisions {n}')
+            tool = page('/rental-owner-guide/tools/fee-benefit/', 'Illustrative worksheet')
+            sitemap()
+            link()
+            link('--check')
+            self.assertEqual(question.read_text().count('href="/rental-owner-guide/tools/fee-benefit/"'), 1)
+            tool.write_text(tool.read_text().replace('<head>', '<head><meta name="robots" content="noindex">'))
+            link()
+            self.assertNotIn('href="/rental-owner-guide/tools/fee-benefit/"', question.read_text())
+
 if __name__ == '__main__':
     unittest.main()
