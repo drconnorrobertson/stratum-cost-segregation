@@ -15,6 +15,12 @@ WORDS = re.compile(r'[a-z0-9]{2,}')
 STOP = set('the and for from with your you how what when why where which that this into about can are does should will best guide page html index www com'.split())
 LIMIT = 8
 
+# Match the next decision even when other articles share more title words.
+DECISION_TOOLS = {
+    '/cost-segregation-questions/compare-study-fees/': '/rental-owner-guide/tools/fee-benefit/',
+    '/cost-segregation-questions/property-size-and-study-pricing/': '/rental-owner-guide/tools/fee-benefit/',
+}
+
 class Page(HTMLParser):
     def __init__(self, url, file):
         super().__init__(convert_charrefs=True)
@@ -149,7 +155,15 @@ def generate(pages):
                     incoming[target] += 1
                     break
     for source in pages:
-        for target in candidates(source):
+        choices = candidates(source)
+        tool = DECISION_TOOLS.get(urlsplit(source).path)
+        if tool:
+            destination = urljoin(source, tool)
+            if destination in pages and destination != source:
+                if destination in choices:
+                    choices.remove(destination)
+                choices.insert(0, destination)
+        for target in choices:
             if len(added[source]) >= 5:
                 break
             if target not in existing[source] | added[source]:
