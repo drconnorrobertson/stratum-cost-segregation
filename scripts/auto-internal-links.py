@@ -17,6 +17,8 @@ LIMIT = 8
 
 # Match the next decision even when other articles share more title words.
 DECISION_TOOLS = {
+    '/cost-segregation-questions/portfolio-pricing-minimums/': '/blog/cost-segregation-study-cost-pricing/',
+    '/cost-segregation-questions/billable-square-footage/': '/blog/cost-segregation-study-cost-pricing/',
     '/cost-segregation-questions/compare-study-fees/': '/rental-owner-guide/tools/fee-benefit/',
     '/cost-segregation-questions/property-size-and-study-pricing/': '/rental-owner-guide/tools/fee-benefit/',
 }
