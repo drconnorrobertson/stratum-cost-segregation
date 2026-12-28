@@ -56,3 +56,8 @@ if (!process.argv.includes('--source')) require('node:child_process').execFileSy
 
 // Reject unsupported numeric results in the deployed fee-benefit worksheet.
 if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-benefit-limits.cjs'),path.join(root,'assets/owner-growth.js')], {cwd:repo,stdio:'inherit'});
+
+// Keep the reviewed guide's complete contents available without client-side JavaScript.
+require('node:child_process').execFileSync('python3', ['scripts/complete-study-toc.py', root], {cwd:repo,stdio:'inherit'});
+
+require('node:child_process').execFileSync('python3', ['scripts/test-study-toc.py',path.join(root,'resources/buyers/engineering-study-versus-desktop-analysis/index.html')], {cwd:repo,stdio:'inherit'});
