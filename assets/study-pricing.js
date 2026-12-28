@@ -6,12 +6,22 @@
     return r.json();
   }).then(policy => {
     document.querySelectorAll('[data-study-fee]').forEach(form => {
+      const area = form.elements.squareFeet;
+      const result = form.querySelector('[data-fee-result]');
+      const initialMessage = result.textContent;
+      function clearEstimate() {
+        result.textContent = area.validity.valid
+          ? 'Select Calculate Study Fee to update your estimate.'
+          : initialMessage;
+      }
+      area.addEventListener('input', clearEstimate);
+      area.addEventListener('invalid', clearEstimate);
       form.addEventListener('submit', event => {
         event.preventDefault();
         if (!form.reportValidity()) return;
-        const sqft = Number(form.elements.squareFeet.value);
+        const sqft = Number(area.value);
         if (!Number.isFinite(sqft) || sqft <= 0) return;
-        form.querySelector('[data-fee-result]').textContent = 'Study fee: ' + money.format(Math.max(policy.minimumPerProperty, sqft * policy.perSquareFoot)) + ' for this property.';
+        result.textContent = 'Study fee: ' + money.format(Math.max(policy.minimumPerProperty, sqft * policy.perSquareFoot)) + ' for this property.';
         if (window.va) window.va('event', {name: 'Study Fee Calculated', data: {path: location.pathname}});
       });
     });
