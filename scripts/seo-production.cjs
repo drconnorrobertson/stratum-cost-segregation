@@ -61,3 +61,6 @@ if (!process.argv.includes('--source')) require('node:child_process').execFileSy
 require('node:child_process').execFileSync('python3', ['scripts/complete-study-toc.py', root], {cwd:repo,stdio:'inherit'});
 
 require('node:child_process').execFileSync('python3', ['scripts/test-study-toc.py',path.join(root,'resources/buyers/engineering-study-versus-desktop-analysis/index.html')], {cwd:repo,stdio:'inherit'});
+
+// Add and validate the reviewed page's downloadable working copy after all publishing passes.
+require('./publish-working-copy.cjs')(root);
