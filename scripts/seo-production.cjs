@@ -64,3 +64,6 @@ require('node:child_process').execFileSync('python3', ['scripts/test-study-toc.p
 
 // Add and validate the reviewed page's downloadable working copy after all publishing passes.
 require('./publish-working-copy.cjs')(root);
+
+// Verify shared navigation dismissal without collecting visitor input.
+require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-navigation-dismissal.cjs'),path.join(repo,'assets/navigation-dismissal.js')], {cwd:repo,stdio:'inherit'});

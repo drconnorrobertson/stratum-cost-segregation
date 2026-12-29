@@ -6,7 +6,7 @@ module.exports=function(out){
  const footer=home.match(/<footer class="footer"[\s\S]*?<\/footer>/)?.[0];
  const navigation=home.match(/\/\/ Navigation behavior([\s\S]*?)\/\/ Scroll-triggered/)?.[1];
  if(!nav||!footer||!navigation)throw Error('Homepage shared navigation/footer not found');
- fs.writeFileSync(path.join(out,'assets/shared-site-navigation.js'),navigation);
+ fs.writeFileSync(path.join(out,'assets/shared-site-navigation.js'),navigation+'\n'+fs.readFileSync(path.join(__dirname,'assets/navigation-dismissal.js'),'utf8'));
  const fonts='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">';
  const styles='<link rel="stylesheet" href="/style.css?v=20261019"><link rel="stylesheet" href="/assets/shared-site-shell.css?v=20261019"><script defer src="/assets/shared-site-navigation.js"></script>';
  const pricing='<section class="comparison-price-band" aria-label="Stratum study pricing"><div><span class="eyebrow">Stratum cost segregation pricing</span><p><strong>$1 per square foot</strong><span>$2,000 minimum per property</span></p></div><a class="btn btn-gold" href="/cost-seg-discovery/">Book a Cost Seg Discovery Call</a></section>';
