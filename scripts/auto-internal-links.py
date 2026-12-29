@@ -17,6 +17,7 @@ LIMIT = 8
 
 # Match the next decision even when other articles share more title words.
 DECISION_TOOLS = {
+    '/resources/cost-seg-preparer-handoff/': '/resources/buyers/cpa-implementation-responsibility-checklist/',
     '/cost-segregation-questions/portfolio-pricing-minimums/': '/blog/cost-segregation-study-cost-pricing/',
     '/cost-segregation-questions/billable-square-footage/': '/blog/cost-segregation-study-cost-pricing/',
     '/cost-segregation-questions/compare-study-fees/': '/rental-owner-guide/tools/fee-benefit/',
