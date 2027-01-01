@@ -214,6 +214,19 @@ const keys=['scope','evidence','reconcile','review','handoff','support'];
 function compare(values){return ['A','B'].map(function(id){const fields=['fee','extra','tax'];const raw=fields.map(k=>String(values[id+k]??'').trim());const valid=raw.every(v=>v!==''&&Number.isFinite(Number(v))&&Number(v)>=0);return {id,total:valid&&Number.isFinite(raw.reduce((s,v)=>s+Number(v),0))?raw.reduce((s,v)=>s+Number(v),0):null,unknown:keys.filter(k=>values[id+k]!=='yes'&&values[id+k]!=='no'),excluded:keys.filter(k=>values[id+k]==='no')};});}
 window.stratumCompareProposals=compare;
 const form=document.getElementById('proposal-form');if(!form)return;
-form.addEventListener('submit',function(event){event.preventDefault();const values=Object.fromEntries(new FormData(form));const rows=compare(values);const text=rows.map(r=>'Proposal '+r.id+'\nEntered cost: '+(r.total===null?'Incomplete: enter each cost category, using 0 only when supported.':new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(r.total))+'\nUnanswered scope questions: '+(r.unknown.join(', ')||'None marked')+'\nExplicit exclusions: '+(r.excluded.join(', ')||'None marked')).join('\n\n')+'\n\nPlease confirm the unanswered items, explain the exclusions, and identify any additional fees before I compare final engagement scopes.';document.getElementById('proposal-result').textContent='Comparison prepared. Review the entered costs, unanswered questions and exclusions below. No provider quality score has been assigned.';document.getElementById('proposal-notes').value=text;});
+const notes = document.getElementById('proposal-notes');
+const status = document.getElementById('proposal-result');
+function resetComparison() {
+  if (!notes.value) return;
+  notes.value = '';
+  status.textContent = 'The proposal details changed. Compare again to refresh your notes.';
+}
+form.addEventListener('input', resetComparison);
+form.addEventListener('change', resetComparison);
+form.addEventListener('invalid', () => {
+  notes.value = '';
+  status.textContent = 'Enter a nonnegative amount with up to two decimal places, or leave an unknown charge blank. Then compare again.';
+}, true);
+form.addEventListener('submit',function(event){event.preventDefault();const values=Object.fromEntries(new FormData(form));const rows=compare(values);const text=rows.map(r=>'Proposal '+r.id+'\nEntered cost: '+(r.total===null?'Incomplete: enter each cost category, using 0 only when supported.':new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(r.total))+'\nUnanswered scope questions: '+(r.unknown.join(', ')||'None marked')+'\nExplicit exclusions: '+(r.excluded.join(', ')||'None marked')).join('\n\n')+'\n\nPlease confirm the unanswered items, explain the exclusions, and identify any additional fees before I compare final engagement scopes.';status.textContent='Comparison prepared. Review the entered costs, unanswered questions and exclusions below. No provider quality score has been assigned.';notes.value=text;});
 })();</script></body>
 </html>
